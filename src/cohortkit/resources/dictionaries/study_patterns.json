@@ -1,0 +1,32 @@
+{
+  "default_label": "INTERVENTIONAL",
+  "interventional_patterns": [
+    "\\brandomi[sz]ed\\b",
+    "\\brandomly assigned\\b",
+    "\\brandom allocation\\b",
+    "\\bclinical trial\\b",
+    "\\bcontrolled trial\\b",
+    "\\bdouble[- ]blind\\b",
+    "\\bsingle[- ]blind\\b",
+    "\\bplacebo\\b",
+    "\\bintervention(?:al)?\\b",
+    "\\btreatment arm\\b",
+    "\\bassigned to\\b",
+    "\\bphase\\s*(?:i|ii|iii|iv|1|2|3|4)\\b",
+    "\\btrial registration\\b"
+  ],
+  "observational_patterns": [
+    "\\bobservational\\b",
+    "\\bretrospective\\b",
+    "\\bprospective cohort\\b",
+    "\\bcohort stud(?:y|ies)\\b",
+    "\\bcase[- ]control\\b",
+    "\\bcross[- ]sectional\\b",
+    "\\bregistry\\b",
+    "\\bdatabase\\b",
+    "\\breviewed medical records\\b",
+    "\\bchart review\\b",
+    "\\bpost hoc analysis\\b",
+    "\\bsecondary analysis\\b"
+  ]
+}

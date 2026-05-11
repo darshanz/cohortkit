@@ -1,0 +1,14 @@
+{
+  "female_patterns": [
+    "\\b(female|females|women|woman|girls|girl)\\b"
+  ],
+  "male_patterns": [
+    "\\b(male|males|men|man|boys|boy)\\b"
+  ],
+  "all_patterns": [
+    "\\b(all sexes|both sexes|male and female|female and male|men and women|women and men|all genders|both genders)\\b"
+  ],
+  "female_exclusion_patterns": [
+    "\\b(exclud\\w+|not eligible|without)\\b.{0,80}\\b(pregnan\\w+|lactating|breast[- ]feeding)\\b"
+  ]
+}

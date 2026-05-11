@@ -1,0 +1,4251 @@
+{
+  "hemorrhage": {
+    "canonical": "Hemorrhage",
+    "variants": [
+      "Hemorrhage"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cerebral_amyloid_angiopathy": {
+    "canonical": "Cerebral Amyloid Angiopathy",
+    "variants": [
+      "Cerebral Amyloid Angiopathy"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stroke": {
+    "canonical": "Stroke",
+    "variants": [
+      "Stroke"
+    ],
+    "category": "train_vocabulary"
+  },
+  "pulmonary_embolism": {
+    "canonical": "Pulmonary Embolism",
+    "variants": [
+      "Pulmonary Embolism"
+    ],
+    "category": "train_vocabulary"
+  },
+  "intracranial_hemorrhages": {
+    "canonical": "Intracranial Hemorrhages",
+    "variants": [
+      "Intracranial Hemorrhages"
+    ],
+    "category": "train_vocabulary"
+  },
+  "acute_ischemic_stroke": {
+    "canonical": "Acute Ischemic Stroke",
+    "variants": [
+      "Acute Ischemic Stroke"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hydrocephalus": {
+    "canonical": "Hydrocephalus",
+    "variants": [
+      "Hydrocephalus"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cerebral_infarction": {
+    "canonical": "Cerebral Infarction",
+    "variants": [
+      "Cerebral Infarction"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cerebral_edema": {
+    "canonical": "Cerebral Edema",
+    "variants": [
+      "Cerebral Edema"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cerebral_injury": {
+    "canonical": "Cerebral Injury",
+    "variants": [
+      "Cerebral Injury"
+    ],
+    "category": "train_vocabulary"
+  },
+  "aspergillosis_and_haematological_malignancy": {
+    "canonical": "Aspergillosis and Haematological Malignancy",
+    "variants": [
+      "Aspergillosis and Haematological Malignancy"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hepatocellular_carcinoma_hcc": {
+    "canonical": "Hepatocellular Carcinoma (HCC)",
+    "variants": [
+      "Hepatocellular Carcinoma",
+      "Hepatocellular Carcinoma (HCC)"
+    ],
+    "category": "train_vocabulary"
+  },
+  "intrahepatic_cholangiocarcinoma_icc": {
+    "canonical": "Intrahepatic Cholangiocarcinoma (Icc)",
+    "variants": [
+      "Intrahepatic Cholangiocarcinoma",
+      "Intrahepatic Cholangiocarcinoma (Icc)"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hepatic_metastasis": {
+    "canonical": "Hepatic Metastasis",
+    "variants": [
+      "Hepatic Metastasis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hepatic_hemangioma": {
+    "canonical": "Hepatic Hemangioma",
+    "variants": [
+      "Hepatic Hemangioma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cyst": {
+    "canonical": "Cyst",
+    "variants": [
+      "Cyst"
+    ],
+    "category": "train_vocabulary"
+  },
+  "focal_nodular_hyperplasia": {
+    "canonical": "Focal Nodular Hyperplasia",
+    "variants": [
+      "Focal Nodular Hyperplasia"
+    ],
+    "category": "train_vocabulary"
+  },
+  "spect_ct": {
+    "canonical": "SPECT-CT",
+    "variants": [
+      "SPECT CT",
+      "SPECT-CT"
+    ],
+    "category": "train_vocabulary"
+  },
+  "malignant_tumors": {
+    "canonical": "Malignant Tumors",
+    "variants": [
+      "Malignant Tumors"
+    ],
+    "category": "train_vocabulary"
+  },
+  "uveal_melanoma": {
+    "canonical": "Uveal Melanoma",
+    "variants": [
+      "Uveal Melanoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "muscle_invasive_bladder_cancer": {
+    "canonical": "Muscle Invasive Bladder Cancer",
+    "variants": [
+      "Muscle Invasive Bladder Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "vats": {
+    "canonical": "VATS",
+    "variants": [
+      "VATS"
+    ],
+    "category": "train_vocabulary"
+  },
+  "lung": {
+    "canonical": "Lung",
+    "variants": [
+      "Lung"
+    ],
+    "category": "train_vocabulary"
+  },
+  "icg_indocyanine_green": {
+    "canonical": "ICG (Indocyanine Green)",
+    "variants": [
+      "ICG",
+      "ICG (Indocyanine Green)"
+    ],
+    "category": "train_vocabulary"
+  },
+  "distal_limbs_bones_fractures": {
+    "canonical": "Distal Limbs Bones Fractures",
+    "variants": [
+      "Distal Limbs Bones Fractures"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hypermetabolic_lymphadenopathy_mediastinum_lower_posterior_and_middle_detected_by_pet_ct_with_18f_fdg_pet": {
+    "canonical": "Hypermetabolic Lymphadenopathy Mediastinum Lower, Posterior and Middle, Detected by PET-CT With 18F-FDG (PET)",
+    "variants": [
+      "Hypermetabolic Lymphadenopathy Mediastinum Lower Posterior and Middle Detected by PET-CT With 18F-FDG (PET)",
+      "Hypermetabolic Lymphadenopathy Mediastinum Lower, Posterior and Middle, Detected by PET CT With 18F FDG (PET)",
+      "Hypermetabolic Lymphadenopathy Mediastinum Lower, Posterior and Middle, Detected by PET-CT With 18F-FDG",
+      "Hypermetabolic Lymphadenopathy Mediastinum Lower, Posterior and Middle, Detected by PET-CT With 18F-FDG (PET)"
+    ],
+    "category": "train_vocabulary"
+  },
+  "arcuate_foramen": {
+    "canonical": "Arcuate Foramen",
+    "variants": [
+      "Arcuate Foramen"
+    ],
+    "category": "train_vocabulary"
+  },
+  "anatomical_variations": {
+    "canonical": "Anatomical Variations",
+    "variants": [
+      "Anatomical Variations"
+    ],
+    "category": "train_vocabulary"
+  },
+  "spine_surgery_complications": {
+    "canonical": "Spine Surgery Complications",
+    "variants": [
+      "Spine Surgery Complications"
+    ],
+    "category": "train_vocabulary"
+  },
+  "positron_emission_tomography": {
+    "canonical": "Positron-Emission Tomography",
+    "variants": [
+      "Positron Emission Tomography",
+      "Positron-Emission Tomography"
+    ],
+    "category": "train_vocabulary"
+  },
+  "severe_pneumonia": {
+    "canonical": "Severe Pneumonia",
+    "variants": [
+      "Severe Pneumonia"
+    ],
+    "category": "train_vocabulary"
+  },
+  "percutaneous_coronary_intervention": {
+    "canonical": "Percutaneous Coronary Intervention",
+    "variants": [
+      "Percutaneous Coronary Intervention"
+    ],
+    "category": "train_vocabulary"
+  },
+  "coronary_physiology": {
+    "canonical": "Coronary Physiology",
+    "variants": [
+      "Coronary Physiology"
+    ],
+    "category": "train_vocabulary"
+  },
+  "computed_tomography": {
+    "canonical": "Computed Tomography",
+    "variants": [
+      "Computed Tomography"
+    ],
+    "category": "train_vocabulary"
+  },
+  "coronary_artery_disease": {
+    "canonical": "Coronary Artery Disease",
+    "variants": [
+      "Coronary Artery Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "infective_endocarditis": {
+    "canonical": "Infective Endocarditis",
+    "variants": [
+      "Infective Endocarditis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "gastric_cancer": {
+    "canonical": "Gastric Cancer",
+    "variants": [
+      "Gastric Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "pancreatic_cancer": {
+    "canonical": "Pancreatic Cancer",
+    "variants": [
+      "Pancreatic Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "liver_cancer": {
+    "canonical": "Liver Cancer",
+    "variants": [
+      "Liver Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "non_small_cell_lung_cancer": {
+    "canonical": "Non-small Cell Lung Cancer",
+    "variants": [
+      "Non small Cell Lung Cancer",
+      "Non-small Cell Lung Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "carcinoma_hepatocellular": {
+    "canonical": "Carcinoma, Hepatocellular",
+    "variants": [
+      "Carcinoma Hepatocellular",
+      "Carcinoma, Hepatocellular"
+    ],
+    "category": "train_vocabulary"
+  },
+  "myeloma_multiple": {
+    "canonical": "Myeloma Multiple",
+    "variants": [
+      "Myeloma Multiple"
+    ],
+    "category": "train_vocabulary"
+  },
+  "lung_nodules": {
+    "canonical": "Lung Nodules",
+    "variants": [
+      "Lung Nodules"
+    ],
+    "category": "train_vocabulary"
+  },
+  "transthyretin_amyloidosis": {
+    "canonical": "Transthyretin Amyloidosis",
+    "variants": [
+      "Transthyretin Amyloidosis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "joint_instability": {
+    "canonical": "Joint Instability",
+    "variants": [
+      "Joint Instability"
+    ],
+    "category": "train_vocabulary"
+  },
+  "wrist_injuries": {
+    "canonical": "Wrist Injuries",
+    "variants": [
+      "Wrist Injuries"
+    ],
+    "category": "train_vocabulary"
+  },
+  "lung_cancer": {
+    "canonical": "Lung Cancer",
+    "variants": [
+      "Lung Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "pneumothorax": {
+    "canonical": "Pneumothorax",
+    "variants": [
+      "Pneumothorax"
+    ],
+    "category": "train_vocabulary"
+  },
+  "metastatic_melanoma_to_the_groin_lymph_nodes": {
+    "canonical": "Metastatic Melanoma to the Groin Lymph Nodes",
+    "variants": [
+      "Metastatic Melanoma to the Groin Lymph Nodes"
+    ],
+    "category": "train_vocabulary"
+  },
+  "coronary_artery_disease_cad": {
+    "canonical": "Coronary Artery Disease (CAD)",
+    "variants": [
+      "Coronary Artery Disease",
+      "Coronary Artery Disease (CAD)"
+    ],
+    "category": "train_vocabulary"
+  },
+  "non_small_cell_lung_cancer_nsclc": {
+    "canonical": "Non-Small-Cell-Lung Cancer (NSCLC)",
+    "variants": [
+      "Non Small Cell Lung Cancer (NSCLC)",
+      "Non-Small-Cell-Lung Cancer",
+      "Non-Small-Cell-Lung Cancer (NSCLC)"
+    ],
+    "category": "train_vocabulary"
+  },
+  "colorectal_cancer": {
+    "canonical": "Colorectal Cancer",
+    "variants": [
+      "Colorectal Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "her_2_positive_breast_cancer": {
+    "canonical": "HER-2 Positive Breast Cancer",
+    "variants": [
+      "HER 2 Positive Breast Cancer",
+      "HER-2 Positive Breast Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "acute_coronary_syndrome": {
+    "canonical": "Acute Coronary Syndrome",
+    "variants": [
+      "Acute Coronary Syndrome"
+    ],
+    "category": "train_vocabulary"
+  },
+  "ischemic_heart_disease": {
+    "canonical": "Ischemic Heart Disease",
+    "variants": [
+      "Ischemic Heart Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "obesity": {
+    "canonical": "Obesity",
+    "variants": [
+      "Obesity"
+    ],
+    "category": "train_vocabulary"
+  },
+  "bariatric_surgery_candidate": {
+    "canonical": "Bariatric Surgery Candidate",
+    "variants": [
+      "Bariatric Surgery Candidate"
+    ],
+    "category": "train_vocabulary"
+  },
+  "neuroendocrine_tumors": {
+    "canonical": "Neuroendocrine Tumors",
+    "variants": [
+      "Neuroendocrine Tumors"
+    ],
+    "category": "train_vocabulary"
+  },
+  "small_intestinal_net": {
+    "canonical": "Small Intestinal NET",
+    "variants": [
+      "Small Intestinal NET"
+    ],
+    "category": "train_vocabulary"
+  },
+  "lymph_node_metastasis": {
+    "canonical": "Lymph Node Metastasis",
+    "variants": [
+      "Lymph Node Metastasis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "idiopathic_pulmonary_fibrosis": {
+    "canonical": "Idiopathic Pulmonary Fibrosis",
+    "variants": [
+      "Idiopathic Pulmonary Fibrosis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "primary_sclerosing_cholangitis": {
+    "canonical": "Primary Sclerosing Cholangitis",
+    "variants": [
+      "Primary Sclerosing Cholangitis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "covid19_pneumonia": {
+    "canonical": "Covid19 Pneumonia",
+    "variants": [
+      "COVID-19 Pneumonia",
+      "Covid19 Pneumonia"
+    ],
+    "category": "train_vocabulary"
+  },
+  "metastatic_colorectal_cancer": {
+    "canonical": "Metastatic Colorectal Cancer",
+    "variants": [
+      "Metastatic Colorectal Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "pain": {
+    "canonical": "Pain",
+    "variants": [
+      "Pain"
+    ],
+    "category": "train_vocabulary"
+  },
+  "pain_postoperative": {
+    "canonical": "Pain, Postoperative",
+    "variants": [
+      "Pain Postoperative",
+      "Pain, Postoperative"
+    ],
+    "category": "train_vocabulary"
+  },
+  "pain_joint": {
+    "canonical": "Pain, Joint",
+    "variants": [
+      "Pain Joint",
+      "Pain, Joint"
+    ],
+    "category": "train_vocabulary"
+  },
+  "knee_pain_chronic": {
+    "canonical": "Knee Pain Chronic",
+    "variants": [
+      "Knee Pain Chronic"
+    ],
+    "category": "train_vocabulary"
+  },
+  "neuropathic_pain": {
+    "canonical": "Neuropathic Pain",
+    "variants": [
+      "Neuropathic Pain"
+    ],
+    "category": "train_vocabulary"
+  },
+  "the_horseshoe_kidney": {
+    "canonical": "The Horseshoe Kidney",
+    "variants": [
+      "The Horseshoe Kidney"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stroke_acute_ischemic": {
+    "canonical": "Stroke, Acute Ischemic",
+    "variants": [
+      "Stroke Acute Ischemic",
+      "Stroke, Acute Ischemic"
+    ],
+    "category": "train_vocabulary"
+  },
+  "thoracic_neoplasms": {
+    "canonical": "Thoracic Neoplasms",
+    "variants": [
+      "Thoracic Neoplasms"
+    ],
+    "category": "train_vocabulary"
+  },
+  "prostate_cancer": {
+    "canonical": "Prostate Cancer",
+    "variants": [
+      "Prostate Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cancer": {
+    "canonical": "Cancer",
+    "variants": [
+      "Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "ischemic_stroke_acute": {
+    "canonical": "Ischemic Stroke, Acute",
+    "variants": [
+      "Ischemic Stroke Acute",
+      "Ischemic Stroke, Acute"
+    ],
+    "category": "train_vocabulary"
+  },
+  "rheumatoid_arthritis": {
+    "canonical": "Rheumatoid Arthritis",
+    "variants": [
+      "Rheumatoid Arthritis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "glioblastoma_multiforme": {
+    "canonical": "Glioblastoma Multiforme",
+    "variants": [
+      "Glioblastoma Multiforme"
+    ],
+    "category": "train_vocabulary"
+  },
+  "moderate_to_severe_chronic_plaque_psoriasis": {
+    "canonical": "Moderate to Severe Chronic Plaque Psoriasis",
+    "variants": [
+      "Moderate to Severe Chronic Plaque Psoriasis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "glioma": {
+    "canonical": "Glioma",
+    "variants": [
+      "Glioma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hyperparathyroidism": {
+    "canonical": "Hyperparathyroidism",
+    "variants": [
+      "Hyperparathyroidism"
+    ],
+    "category": "train_vocabulary"
+  },
+  "spondyloarthritis": {
+    "canonical": "Spondyloarthritis",
+    "variants": [
+      "Spondyloarthritis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "prostatic_neoplasms": {
+    "canonical": "Prostatic Neoplasms",
+    "variants": [
+      "Prostatic Neoplasms"
+    ],
+    "category": "train_vocabulary"
+  },
+  "lung_malignancies": {
+    "canonical": "Lung Malignancies",
+    "variants": [
+      "Lung Malignancies"
+    ],
+    "category": "train_vocabulary"
+  },
+  "mediastinal_lymphadenopathy": {
+    "canonical": "Mediastinal Lymphadenopathy",
+    "variants": [
+      "Mediastinal Lymphadenopathy"
+    ],
+    "category": "train_vocabulary"
+  },
+  "nephrolithiasis": {
+    "canonical": "Nephrolithiasis",
+    "variants": [
+      "Nephrolithiasis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stroke_cardiovascular": {
+    "canonical": "Stroke, Cardiovascular",
+    "variants": [
+      "Stroke Cardiovascular",
+      "Stroke, Cardiovascular"
+    ],
+    "category": "train_vocabulary"
+  },
+  "post_operative_pain": {
+    "canonical": "Post Operative Pain",
+    "variants": [
+      "Post Operative Pain"
+    ],
+    "category": "train_vocabulary"
+  },
+  "mechanisms_of_analgesia": {
+    "canonical": "Mechanisms of Analgesia",
+    "variants": [
+      "Mechanisms of Analgesia"
+    ],
+    "category": "train_vocabulary"
+  },
+  "patellofemoral_dislocation": {
+    "canonical": "Patellofemoral Dislocation",
+    "variants": [
+      "Patellofemoral Dislocation"
+    ],
+    "category": "train_vocabulary"
+  },
+  "chronic_obstructive_pulmonary_disease": {
+    "canonical": "Chronic Obstructive Pulmonary Disease",
+    "variants": [
+      "Chronic Obstructive Pulmonary Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "clear_cell_renal_cell_carcinoma": {
+    "canonical": "Clear Cell Renal Cell Carcinoma",
+    "variants": [
+      "Clear Cell Renal Cell Carcinoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cartilage_lesion": {
+    "canonical": "Cartilage Lesion",
+    "variants": [
+      "Cartilage Lesion"
+    ],
+    "category": "train_vocabulary"
+  },
+  "osteochondral_lesion": {
+    "canonical": "Osteochondral Lesion",
+    "variants": [
+      "Osteochondral Lesion"
+    ],
+    "category": "train_vocabulary"
+  },
+  "breast_cancer": {
+    "canonical": "Breast Cancer",
+    "variants": [
+      "Breast Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "adaptive_expertise": {
+    "canonical": "Adaptive Expertise",
+    "variants": [
+      "Adaptive Expertise"
+    ],
+    "category": "train_vocabulary"
+  },
+  "error_management_training": {
+    "canonical": "Error Management Training",
+    "variants": [
+      "Error Management Training"
+    ],
+    "category": "train_vocabulary"
+  },
+  "learning": {
+    "canonical": "Learning",
+    "variants": [
+      "Learning"
+    ],
+    "category": "train_vocabulary"
+  },
+  "type_2_myocardial_infarction": {
+    "canonical": "Type 2 Myocardial Infarction",
+    "variants": [
+      "Type 2 Myocardial Infarction"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cystic_fibrosis": {
+    "canonical": "Cystic Fibrosis",
+    "variants": [
+      "Cystic Fibrosis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "laao_with_amplatzer_amulet": {
+    "canonical": "LAAO With Amplatzer Amulet",
+    "variants": [
+      "LAAO With Amplatzer Amulet"
+    ],
+    "category": "train_vocabulary"
+  },
+  "primary_aldosteronism_with_bilateral_adrenal_lesions": {
+    "canonical": "Primary Aldosteronism With Bilateral Adrenal Lesions",
+    "variants": [
+      "Primary Aldosteronism With Bilateral Adrenal Lesions"
+    ],
+    "category": "train_vocabulary"
+  },
+  "traumatic_brain_injury": {
+    "canonical": "Traumatic Brain Injury",
+    "variants": [
+      "Traumatic Brain Injury"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cardiac_arrest": {
+    "canonical": "Cardiac Arrest",
+    "variants": [
+      "Cardiac Arrest"
+    ],
+    "category": "train_vocabulary"
+  },
+  "bronchial_neoplasms": {
+    "canonical": "Bronchial Neoplasms",
+    "variants": [
+      "Bronchial Neoplasms"
+    ],
+    "category": "train_vocabulary"
+  },
+  "malignant_neoplasm_of_oropharynx_stage_iii": {
+    "canonical": "Malignant Neoplasm of Oropharynx Stage III",
+    "variants": [
+      "Malignant Neoplasm of Oropharynx Stage III"
+    ],
+    "category": "train_vocabulary"
+  },
+  "malignant_neoplasm_of_larynx_stage_iii": {
+    "canonical": "Malignant Neoplasm of Larynx Stage III",
+    "variants": [
+      "Malignant Neoplasm of Larynx Stage III"
+    ],
+    "category": "train_vocabulary"
+  },
+  "malignant_neoplasm_of_hypopharynx_stage_iii": {
+    "canonical": "Malignant Neoplasm of Hypopharynx Stage III",
+    "variants": [
+      "Malignant Neoplasm of Hypopharynx Stage III"
+    ],
+    "category": "train_vocabulary"
+  },
+  "malignant_neoplasm_of_oropharynx_stage_iva": {
+    "canonical": "Malignant Neoplasm of Oropharynx Stage IVa",
+    "variants": [
+      "Malignant Neoplasm of Oropharynx Stage IVa"
+    ],
+    "category": "train_vocabulary"
+  },
+  "malignant_neoplasm_of_oropharynx_stage_ivb": {
+    "canonical": "Malignant Neoplasm of Oropharynx Stage IVb",
+    "variants": [
+      "Malignant Neoplasm of Oropharynx Stage IVb"
+    ],
+    "category": "train_vocabulary"
+  },
+  "malignant_neoplasm_of_larynx_stage_iv": {
+    "canonical": "Malignant Neoplasm of Larynx Stage IV",
+    "variants": [
+      "Malignant Neoplasm of Larynx Stage IV"
+    ],
+    "category": "train_vocabulary"
+  },
+  "malignant_neoplasm_of_hypopharynx_stage_iva": {
+    "canonical": "Malignant Neoplasm of Hypopharynx Stage IVa",
+    "variants": [
+      "Malignant Neoplasm of Hypopharynx Stage IVa"
+    ],
+    "category": "train_vocabulary"
+  },
+  "malignant_neoplasm_of_hypopharynx_stage_ivb": {
+    "canonical": "Malignant Neoplasm of Hypopharynx Stage IVb",
+    "variants": [
+      "Malignant Neoplasm of Hypopharynx Stage IVb"
+    ],
+    "category": "train_vocabulary"
+  },
+  "radiomics": {
+    "canonical": "Radiomics",
+    "variants": [
+      "Radiomics"
+    ],
+    "category": "train_vocabulary"
+  },
+  "deep_learning": {
+    "canonical": "Deep Learning",
+    "variants": [
+      "Deep Learning"
+    ],
+    "category": "train_vocabulary"
+  },
+  "artificial_intelligence": {
+    "canonical": "Artificial Intelligence",
+    "variants": [
+      "Artificial Intelligence"
+    ],
+    "category": "train_vocabulary"
+  },
+  "body_composition": {
+    "canonical": "Body Composition",
+    "variants": [
+      "Body Composition"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_ii_prostate_adenocarcinoma": {
+    "canonical": "Stage II Prostate Adenocarcinoma",
+    "variants": [
+      "Stage II Prostate Adenocarcinoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_iii_prostate_adenocarcinoma": {
+    "canonical": "Stage III Prostate Adenocarcinoma",
+    "variants": [
+      "Stage III Prostate Adenocarcinoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_iv_prostate_adenocarcinoma": {
+    "canonical": "Stage IV Prostate Adenocarcinoma",
+    "variants": [
+      "Stage IV Prostate Adenocarcinoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "diabetic_macular_edema_dme": {
+    "canonical": "Diabetic Macular Edema (DME)",
+    "variants": [
+      "Diabetic Macular Edema",
+      "Diabetic Macular Edema (DME)"
+    ],
+    "category": "train_vocabulary"
+  },
+  "ischemic_stroke": {
+    "canonical": "Ischemic Stroke",
+    "variants": [
+      "Ischemic Stroke"
+    ],
+    "category": "train_vocabulary"
+  },
+  "giant_cell_arteritis": {
+    "canonical": "Giant Cell Arteritis",
+    "variants": [
+      "Giant Cell Arteritis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "brain_diseases": {
+    "canonical": "Brain Diseases",
+    "variants": [
+      "Brain Diseases"
+    ],
+    "category": "train_vocabulary"
+  },
+  "colonic_neoplasms": {
+    "canonical": "Colonic Neoplasms",
+    "variants": [
+      "Colonic Neoplasms"
+    ],
+    "category": "train_vocabulary"
+  },
+  "healthy_subject": {
+    "canonical": "Healthy Subject",
+    "variants": [
+      "Healthy Subject"
+    ],
+    "category": "train_vocabulary"
+  },
+  "pancreatic_carcinoma": {
+    "canonical": "Pancreatic Carcinoma",
+    "variants": [
+      "Pancreatic Carcinoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "parathyroid_adenoma": {
+    "canonical": "Parathyroid Adenoma",
+    "variants": [
+      "Parathyroid Adenoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "f18_choline": {
+    "canonical": "F18-choline",
+    "variants": [
+      "F18 choline",
+      "F18-choline"
+    ],
+    "category": "train_vocabulary"
+  },
+  "fall": {
+    "canonical": "Fall",
+    "variants": [
+      "Fall"
+    ],
+    "category": "train_vocabulary"
+  },
+  "intracranial_bleed": {
+    "canonical": "Intracranial Bleed",
+    "variants": [
+      "Intracranial Bleed"
+    ],
+    "category": "train_vocabulary"
+  },
+  "graft_rejection": {
+    "canonical": "Graft Rejection",
+    "variants": [
+      "Graft Rejection"
+    ],
+    "category": "train_vocabulary"
+  },
+  "heart_transplantation": {
+    "canonical": "Heart Transplantation",
+    "variants": [
+      "Heart Transplantation"
+    ],
+    "category": "train_vocabulary"
+  },
+  "liver_transplantation": {
+    "canonical": "Liver Transplantation",
+    "variants": [
+      "Liver Transplantation"
+    ],
+    "category": "train_vocabulary"
+  },
+  "degenerative_disc_disease": {
+    "canonical": "Degenerative Disc Disease",
+    "variants": [
+      "Degenerative Disc Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "back_pain_low": {
+    "canonical": "Back Pain, Low",
+    "variants": [
+      "Back Pain Low",
+      "Back Pain, Low"
+    ],
+    "category": "train_vocabulary"
+  },
+  "keloid": {
+    "canonical": "Keloid",
+    "variants": [
+      "Keloid"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hepatocellular_carcinoma": {
+    "canonical": "Hepatocellular Carcinoma",
+    "variants": [
+      "Hepatocellular Carcinoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "glioma_malignant": {
+    "canonical": "Glioma, Malignant",
+    "variants": [
+      "Glioma Malignant",
+      "Glioma, Malignant"
+    ],
+    "category": "train_vocabulary"
+  },
+  "glioma_glioblastoma_multiforme": {
+    "canonical": "Glioma Glioblastoma Multiforme",
+    "variants": [
+      "Glioma Glioblastoma Multiforme"
+    ],
+    "category": "train_vocabulary"
+  },
+  "psoriasis": {
+    "canonical": "Psoriasis",
+    "variants": [
+      "Psoriasis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "18f_fapi": {
+    "canonical": "18F-FAPI",
+    "variants": [
+      "18F FAPI",
+      "18F-FAPI"
+    ],
+    "category": "train_vocabulary"
+  },
+  "18f_fdg": {
+    "canonical": "18F-FDG",
+    "variants": [
+      "18F FDG",
+      "18F-FDG"
+    ],
+    "category": "train_vocabulary"
+  },
+  "pancreas_adenocarcinoma": {
+    "canonical": "Pancreas Adenocarcinoma",
+    "variants": [
+      "Pancreas Adenocarcinoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "diagnosis": {
+    "canonical": "Diagnosis",
+    "variants": [
+      "Diagnosis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "staging": {
+    "canonical": "Staging",
+    "variants": [
+      "Staging"
+    ],
+    "category": "train_vocabulary"
+  },
+  "angina_stable_chest_pain": {
+    "canonical": "Angina, Stable Chest Pain",
+    "variants": [
+      "Angina Stable Chest Pain",
+      "Angina, Stable Chest Pain"
+    ],
+    "category": "train_vocabulary"
+  },
+  "ophthalmological_disorder": {
+    "canonical": "Ophthalmological Disorder",
+    "variants": [
+      "Ophthalmological Disorder"
+    ],
+    "category": "train_vocabulary"
+  },
+  "corneal_dystrophy": {
+    "canonical": "Corneal Dystrophy",
+    "variants": [
+      "Corneal Dystrophy"
+    ],
+    "category": "train_vocabulary"
+  },
+  "treatment": {
+    "canonical": "Treatment",
+    "variants": [
+      "Treatment"
+    ],
+    "category": "train_vocabulary"
+  },
+  "therapy": {
+    "canonical": "Therapy",
+    "variants": [
+      "Therapy"
+    ],
+    "category": "train_vocabulary"
+  },
+  "keratoconus": {
+    "canonical": "Keratoconus",
+    "variants": [
+      "Keratoconus"
+    ],
+    "category": "train_vocabulary"
+  },
+  "bowel_obstruction_small": {
+    "canonical": "Bowel Obstruction Small",
+    "variants": [
+      "Bowel Obstruction Small"
+    ],
+    "category": "train_vocabulary"
+  },
+  "ovarian_cancer_stage_iii": {
+    "canonical": "Ovarian Cancer Stage III",
+    "variants": [
+      "Ovarian Cancer Stage III"
+    ],
+    "category": "train_vocabulary"
+  },
+  "ovarian_cancer_stage_iv": {
+    "canonical": "Ovarian Cancer Stage IV",
+    "variants": [
+      "Ovarian Cancer Stage IV"
+    ],
+    "category": "train_vocabulary"
+  },
+  "pulmonary_disease": {
+    "canonical": "Pulmonary Disease",
+    "variants": [
+      "Pulmonary Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "neurogenic_myositis_ossificans": {
+    "canonical": "Neurogenic Myositis Ossificans",
+    "variants": [
+      "Neurogenic Myositis Ossificans"
+    ],
+    "category": "train_vocabulary"
+  },
+  "neurogenic_para_osteo_arthritis": {
+    "canonical": "Neurogenic Para-osteo-arthritis",
+    "variants": [
+      "Neurogenic Para osteo arthritis",
+      "Neurogenic Para-osteo-arthritis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "diabetes_mellitus_type_2": {
+    "canonical": "Diabetes Mellitus, Type 2",
+    "variants": [
+      "Diabetes Mellitus Type 2",
+      "Diabetes Mellitus, Type 2"
+    ],
+    "category": "train_vocabulary"
+  },
+  "vascular_inflammation": {
+    "canonical": "Vascular Inflammation",
+    "variants": [
+      "Vascular Inflammation"
+    ],
+    "category": "train_vocabulary"
+  },
+  "covid_19": {
+    "canonical": "COVID-19",
+    "variants": [
+      "COVID 19",
+      "COVID-19",
+      "Covid19"
+    ],
+    "category": "train_vocabulary"
+  },
+  "lung_function_decreased": {
+    "canonical": "Lung Function Decreased",
+    "variants": [
+      "Lung Function Decreased"
+    ],
+    "category": "train_vocabulary"
+  },
+  "xray_complication": {
+    "canonical": "Xray Complication",
+    "variants": [
+      "Xray Complication"
+    ],
+    "category": "train_vocabulary"
+  },
+  "flat_feet": {
+    "canonical": "Flat Feet",
+    "variants": [
+      "Flat Feet"
+    ],
+    "category": "train_vocabulary"
+  },
+  "tbi_traumatic_brain_injury": {
+    "canonical": "TBI (Traumatic Brain Injury)",
+    "variants": [
+      "TBI",
+      "TBI (Traumatic Brain Injury)"
+    ],
+    "category": "train_vocabulary"
+  },
+  "measurements_in_mandibular_symphysis": {
+    "canonical": "Measurements in Mandibular Symphysis",
+    "variants": [
+      "Measurements in Mandibular Symphysis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "head_and_neck_neoplasms": {
+    "canonical": "Head and Neck Neoplasms",
+    "variants": [
+      "Head and Neck Neoplasms"
+    ],
+    "category": "train_vocabulary"
+  },
+  "thyroid_neoplasm": {
+    "canonical": "Thyroid Neoplasm",
+    "variants": [
+      "Thyroid Neoplasm"
+    ],
+    "category": "train_vocabulary"
+  },
+  "skin_neoplasm": {
+    "canonical": "Skin Neoplasm",
+    "variants": [
+      "Skin Neoplasm"
+    ],
+    "category": "train_vocabulary"
+  },
+  "arthritis_rheumatoid": {
+    "canonical": "Arthritis, Rheumatoid",
+    "variants": [
+      "Arthritis Rheumatoid",
+      "Arthritis, Rheumatoid"
+    ],
+    "category": "train_vocabulary"
+  },
+  "congenital_hyperinsulinism_chi": {
+    "canonical": "Congenital Hyperinsulinism (CHI)",
+    "variants": [
+      "Congenital Hyperinsulinism",
+      "Congenital Hyperinsulinism (CHI)"
+    ],
+    "category": "train_vocabulary"
+  },
+  "persistent_hyperinsulinemic_hypoglycemia_of_infancy_phhi": {
+    "canonical": "Persistent Hyperinsulinemic Hypoglycemia of Infancy (PHHI)",
+    "variants": [
+      "Persistent Hyperinsulinemic Hypoglycemia of Infancy",
+      "Persistent Hyperinsulinemic Hypoglycemia of Infancy (PHHI)"
+    ],
+    "category": "train_vocabulary"
+  },
+  "opioid_use_disorder": {
+    "canonical": "Opioid Use Disorder",
+    "variants": [
+      "Opioid Use Disorder"
+    ],
+    "category": "train_vocabulary"
+  },
+  "non_tumor_salivary_gland_diseases_of_the_parotid_glands": {
+    "canonical": "Non Tumor Salivary Gland Diseases of the Parotid Glands",
+    "variants": [
+      "Non Tumor Salivary Gland Diseases of the Parotid Glands"
+    ],
+    "category": "train_vocabulary"
+  },
+  "non_tumor_salivary_gland_diseases_of_the_submandibular_glands": {
+    "canonical": "Non Tumor Salivary Gland Diseases of the Submandibular Glands",
+    "variants": [
+      "Non Tumor Salivary Gland Diseases of the Submandibular Glands"
+    ],
+    "category": "train_vocabulary"
+  },
+  "vascular_diseases": {
+    "canonical": "Vascular Diseases",
+    "variants": [
+      "Vascular Diseases"
+    ],
+    "category": "train_vocabulary"
+  },
+  "radiation_dosage": {
+    "canonical": "Radiation Dosage",
+    "variants": [
+      "Radiation Dosage"
+    ],
+    "category": "train_vocabulary"
+  },
+  "metastasis_to_lung": {
+    "canonical": "Metastasis to Lung",
+    "variants": [
+      "Metastasis to Lung"
+    ],
+    "category": "train_vocabulary"
+  },
+  "peripheral_arterial_disease": {
+    "canonical": "Peripheral Arterial Disease",
+    "variants": [
+      "Peripheral Arterial Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "renal_insufficiency": {
+    "canonical": "Renal Insufficiency",
+    "variants": [
+      "Renal Insufficiency"
+    ],
+    "category": "train_vocabulary"
+  },
+  "her2_positive_carcinoma_of_breast": {
+    "canonical": "HER2-positive Carcinoma of Breast",
+    "variants": [
+      "HER2 positive Carcinoma of Breast",
+      "HER2-positive Carcinoma of Breast"
+    ],
+    "category": "train_vocabulary"
+  },
+  "brain_edema": {
+    "canonical": "Brain Edema",
+    "variants": [
+      "Brain Edema"
+    ],
+    "category": "train_vocabulary"
+  },
+  "covid19": {
+    "canonical": "covid19",
+    "variants": [
+      "covid19"
+    ],
+    "category": "train_vocabulary"
+  },
+  "sars_cov_2_infection": {
+    "canonical": "SARS-CoV-2 Infection",
+    "variants": [
+      "SARS CoV 2 Infection",
+      "SARS-CoV-2 Infection"
+    ],
+    "category": "train_vocabulary"
+  },
+  "primary_aldosteronism": {
+    "canonical": "Primary Aldosteronism",
+    "variants": [
+      "Primary Aldosteronism"
+    ],
+    "category": "train_vocabulary"
+  },
+  "radiofrequency_ablation": {
+    "canonical": "Radiofrequency Ablation",
+    "variants": [
+      "Radiofrequency Ablation"
+    ],
+    "category": "train_vocabulary"
+  },
+  "ultrasonography": {
+    "canonical": "Ultrasonography",
+    "variants": [
+      "Ultrasonography"
+    ],
+    "category": "train_vocabulary"
+  },
+  "liver_tumors": {
+    "canonical": "Liver Tumors",
+    "variants": [
+      "Liver Tumors"
+    ],
+    "category": "train_vocabulary"
+  },
+  "metastatic_breast_cancer": {
+    "canonical": "Metastatic Breast Cancer",
+    "variants": [
+      "Metastatic Breast Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "acute_myeloid_leukemia": {
+    "canonical": "Acute Myeloid Leukemia",
+    "variants": [
+      "Acute Myeloid Leukemia"
+    ],
+    "category": "train_vocabulary"
+  },
+  "acute_lymphoblastic_leukemia": {
+    "canonical": "Acute Lymphoblastic Leukemia",
+    "variants": [
+      "Acute Lymphoblastic Leukemia"
+    ],
+    "category": "train_vocabulary"
+  },
+  "haematopoietic_stem_cell_transplant_autologous": {
+    "canonical": "Haematopoietic Stem Cell Transplant, Autologous",
+    "variants": [
+      "Haematopoietic Stem Cell Transplant Autologous",
+      "Haematopoietic Stem Cell Transplant, Autologous"
+    ],
+    "category": "train_vocabulary"
+  },
+  "haematopoietic_stem_cell_transplant_allogeneic": {
+    "canonical": "Haematopoietic Stem Cell Transplant, Allogeneic",
+    "variants": [
+      "Haematopoietic Stem Cell Transplant Allogeneic",
+      "Haematopoietic Stem Cell Transplant, Allogeneic"
+    ],
+    "category": "train_vocabulary"
+  },
+  "febrile_neutropenia": {
+    "canonical": "Febrile Neutropenia",
+    "variants": [
+      "Febrile Neutropenia"
+    ],
+    "category": "train_vocabulary"
+  },
+  "subjects_at_high_risk_of_lung_cancer_due_to_smoking": {
+    "canonical": "Subjects at High Risk of Lung Cancer Due to Smoking",
+    "variants": [
+      "Subjects at High Risk of Lung Cancer Due to Smoking"
+    ],
+    "category": "train_vocabulary"
+  },
+  "high_risk_prostate_cancer": {
+    "canonical": "High Risk Prostate Cancer",
+    "variants": [
+      "High Risk Prostate Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "thyroid_nodule": {
+    "canonical": "Thyroid Nodule",
+    "variants": [
+      "Thyroid Nodule"
+    ],
+    "category": "train_vocabulary"
+  },
+  "thyroid_neoplasms": {
+    "canonical": "Thyroid Neoplasms",
+    "variants": [
+      "Thyroid Neoplasms"
+    ],
+    "category": "train_vocabulary"
+  },
+  "type_2_diabetes_mellitus": {
+    "canonical": "Type 2 Diabetes Mellitus",
+    "variants": [
+      "Type 2 Diabetes Mellitus"
+    ],
+    "category": "train_vocabulary"
+  },
+  "chemotherapy_effect": {
+    "canonical": "Chemotherapy Effect",
+    "variants": [
+      "Chemotherapy Effect"
+    ],
+    "category": "train_vocabulary"
+  },
+  "heart_failure": {
+    "canonical": "Heart Failure",
+    "variants": [
+      "Heart Failure"
+    ],
+    "category": "train_vocabulary"
+  },
+  "acute_aortic_syndrome": {
+    "canonical": "Acute Aortic Syndrome",
+    "variants": [
+      "Acute Aortic Syndrome"
+    ],
+    "category": "train_vocabulary"
+  },
+  "aortic_dissection": {
+    "canonical": "Aortic Dissection",
+    "variants": [
+      "Aortic Dissection"
+    ],
+    "category": "train_vocabulary"
+  },
+  "penetrating_aortic_ulcer": {
+    "canonical": "Penetrating Aortic Ulcer",
+    "variants": [
+      "Penetrating Aortic Ulcer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "intramural_hematoma": {
+    "canonical": "Intramural Hematoma",
+    "variants": [
+      "Intramural Hematoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "metastatic_cancer": {
+    "canonical": "Metastatic Cancer",
+    "variants": [
+      "Metastatic Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "unspecified_adult_solid_tumor_protocol_specific": {
+    "canonical": "Unspecified Adult Solid Tumor, Protocol Specific",
+    "variants": [
+      "Unspecified Adult Solid Tumor Protocol Specific",
+      "Unspecified Adult Solid Tumor, Protocol Specific"
+    ],
+    "category": "train_vocabulary"
+  },
+  "vaccine_reaction": {
+    "canonical": "Vaccine Reaction",
+    "variants": [
+      "Vaccine Reaction"
+    ],
+    "category": "train_vocabulary"
+  },
+  "oncology": {
+    "canonical": "Oncology",
+    "variants": [
+      "Oncology"
+    ],
+    "category": "train_vocabulary"
+  },
+  "dementia_alzheimers": {
+    "canonical": "Dementia Alzheimers",
+    "variants": [
+      "Dementia Alzheimers"
+    ],
+    "category": "train_vocabulary"
+  },
+  "primary_malignant_liver_neoplasm": {
+    "canonical": "Primary Malignant Liver Neoplasm",
+    "variants": [
+      "Primary Malignant Liver Neoplasm"
+    ],
+    "category": "train_vocabulary"
+  },
+  "healthy": {
+    "canonical": "Healthy",
+    "variants": [
+      "Healthy"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hyperthyroidism": {
+    "canonical": "Hyperthyroidism",
+    "variants": [
+      "Hyperthyroidism"
+    ],
+    "category": "train_vocabulary"
+  },
+  "severe_acute_respiratory_syndrome_coronavirus_2": {
+    "canonical": "Severe Acute Respiratory Syndrome Coronavirus 2",
+    "variants": [
+      "Severe Acute Respiratory Syndrome Coronavirus 2"
+    ],
+    "category": "train_vocabulary"
+  },
+  "nasopharyngeal_carcinoma": {
+    "canonical": "Nasopharyngeal Carcinoma",
+    "variants": [
+      "Nasopharyngeal Carcinoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "subarachnoid_hemorrhage": {
+    "canonical": "Subarachnoid Hemorrhage",
+    "variants": [
+      "Subarachnoid Hemorrhage"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cerebral_vasospasm": {
+    "canonical": "Cerebral Vasospasm",
+    "variants": [
+      "Cerebral Vasospasm"
+    ],
+    "category": "train_vocabulary"
+  },
+  "delayed_cerebral_ischemia": {
+    "canonical": "Delayed Cerebral Ischemia",
+    "variants": [
+      "Delayed Cerebral Ischemia"
+    ],
+    "category": "train_vocabulary"
+  },
+  "dysplasia_hip": {
+    "canonical": "Dysplasia; Hip",
+    "variants": [
+      "Dysplasia; Hip"
+    ],
+    "category": "train_vocabulary"
+  },
+  "interstitial_lung_disease": {
+    "canonical": "Interstitial Lung Disease",
+    "variants": [
+      "Interstitial Lung Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "ipf": {
+    "canonical": "IPF",
+    "variants": [
+      "IPF"
+    ],
+    "category": "train_vocabulary"
+  },
+  "prostate_cancer_recurrent": {
+    "canonical": "Prostate Cancer Recurrent",
+    "variants": [
+      "Prostate Cancer Recurrent"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cancer_lung": {
+    "canonical": "Cancer, Lung",
+    "variants": [
+      "Cancer Lung",
+      "Cancer, Lung"
+    ],
+    "category": "train_vocabulary"
+  },
+  "liver_metastases": {
+    "canonical": "Liver Metastases",
+    "variants": [
+      "Liver Metastases"
+    ],
+    "category": "train_vocabulary"
+  },
+  "pancreatic_neoplasms": {
+    "canonical": "Pancreatic Neoplasms",
+    "variants": [
+      "Pancreatic Neoplasms"
+    ],
+    "category": "train_vocabulary"
+  },
+  "covid19_2": {
+    "canonical": "Covid19",
+    "variants": [
+      "COVID-19",
+      "Covid19"
+    ],
+    "category": "train_vocabulary"
+  },
+  "endothelial_dysfunction": {
+    "canonical": "Endothelial Dysfunction",
+    "variants": [
+      "Endothelial Dysfunction"
+    ],
+    "category": "train_vocabulary"
+  },
+  "pet_imaging": {
+    "canonical": "PET Imaging",
+    "variants": [
+      "PET Imaging"
+    ],
+    "category": "train_vocabulary"
+  },
+  "follicular_lymphoma": {
+    "canonical": "Follicular Lymphoma",
+    "variants": [
+      "Follicular Lymphoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "wounds_and_injuries_hands": {
+    "canonical": "Wounds and Injuries, Hands",
+    "variants": [
+      "Wounds and Injuries Hands",
+      "Wounds and Injuries, Hands"
+    ],
+    "category": "train_vocabulary"
+  },
+  "wounds_and_injuries_wrists": {
+    "canonical": "Wounds and Injuries, Wrists",
+    "variants": [
+      "Wounds and Injuries Wrists",
+      "Wounds and Injuries, Wrists"
+    ],
+    "category": "train_vocabulary"
+  },
+  "wounds_and_injuries_feet": {
+    "canonical": "Wounds and Injuries, Feet",
+    "variants": [
+      "Wounds and Injuries Feet",
+      "Wounds and Injuries, Feet"
+    ],
+    "category": "train_vocabulary"
+  },
+  "wounds_and_injuries_ankles": {
+    "canonical": "Wounds and Injuries, Ankles",
+    "variants": [
+      "Wounds and Injuries Ankles",
+      "Wounds and Injuries, Ankles"
+    ],
+    "category": "train_vocabulary"
+  },
+  "contrast_media": {
+    "canonical": "Contrast Media",
+    "variants": [
+      "Contrast Media"
+    ],
+    "category": "train_vocabulary"
+  },
+  "comfort": {
+    "canonical": "Comfort",
+    "variants": [
+      "Comfort"
+    ],
+    "category": "train_vocabulary"
+  },
+  "temperature": {
+    "canonical": "Temperature",
+    "variants": [
+      "Temperature"
+    ],
+    "category": "train_vocabulary"
+  },
+  "abdomen": {
+    "canonical": "Abdomen",
+    "variants": [
+      "Abdomen"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hcc": {
+    "canonical": "Hepatocellular Carcinoma (HCC)",
+    "variants": [
+      "HCC",
+      "Hepatocellular Carcinoma (HCC)",
+      "hepatocellular carcinoma"
+    ],
+    "category": "abbreviation"
+  },
+  "coronary_disease": {
+    "canonical": "Coronary Disease",
+    "variants": [
+      "Coronary Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "prostate_neoplasms": {
+    "canonical": "Prostate Neoplasms",
+    "variants": [
+      "Prostate Neoplasms"
+    ],
+    "category": "train_vocabulary"
+  },
+  "head_and_neck_cancer": {
+    "canonical": "Head and Neck Cancer",
+    "variants": [
+      "Head and Neck Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "benign_neoplasm": {
+    "canonical": "Benign Neoplasm",
+    "variants": [
+      "Benign Neoplasm"
+    ],
+    "category": "train_vocabulary"
+  },
+  "malignant_neoplasm": {
+    "canonical": "Malignant Neoplasm",
+    "variants": [
+      "Malignant Neoplasm"
+    ],
+    "category": "train_vocabulary"
+  },
+  "vibration_exposure": {
+    "canonical": "Vibration; Exposure",
+    "variants": [
+      "Vibration; Exposure"
+    ],
+    "category": "train_vocabulary"
+  },
+  "neoplasms_liver": {
+    "canonical": "Neoplasms, Liver",
+    "variants": [
+      "Neoplasms Liver",
+      "Neoplasms, Liver"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hepatic_neoplasms": {
+    "canonical": "Hepatic Neoplasms",
+    "variants": [
+      "Hepatic Neoplasms"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hepatic_cancer": {
+    "canonical": "Hepatic Cancer",
+    "variants": [
+      "Hepatic Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "fertility": {
+    "canonical": "Fertility",
+    "variants": [
+      "Fertility"
+    ],
+    "category": "train_vocabulary"
+  },
+  "metabolic_preparation": {
+    "canonical": "Metabolic Preparation",
+    "variants": [
+      "Metabolic Preparation"
+    ],
+    "category": "train_vocabulary"
+  },
+  "myocardial_inflammation": {
+    "canonical": "Myocardial Inflammation",
+    "variants": [
+      "Myocardial Inflammation"
+    ],
+    "category": "train_vocabulary"
+  },
+  "postoperative_complications": {
+    "canonical": "Postoperative Complications",
+    "variants": [
+      "Postoperative Complications"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stroke_acute": {
+    "canonical": "Stroke, Acute",
+    "variants": [
+      "Stroke Acute",
+      "Stroke, Acute"
+    ],
+    "category": "train_vocabulary"
+  },
+  "thymoma": {
+    "canonical": "Thymoma",
+    "variants": [
+      "Thymoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "histology": {
+    "canonical": "Histology",
+    "variants": [
+      "Histology"
+    ],
+    "category": "train_vocabulary"
+  },
+  "prognostic_factors": {
+    "canonical": "Prognostic Factors",
+    "variants": [
+      "Prognostic Factors"
+    ],
+    "category": "train_vocabulary"
+  },
+  "avascular_necrosis": {
+    "canonical": "Avascular Necrosis",
+    "variants": [
+      "Avascular Necrosis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "humeral_fractures": {
+    "canonical": "Humeral Fractures",
+    "variants": [
+      "Humeral Fractures"
+    ],
+    "category": "train_vocabulary"
+  },
+  "mesothelioma_malignant": {
+    "canonical": "Mesothelioma, Malignant",
+    "variants": [
+      "Mesothelioma Malignant",
+      "Mesothelioma, Malignant"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hepatocarcinoma": {
+    "canonical": "Hepatocarcinoma",
+    "variants": [
+      "Hepatocarcinoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "image_body": {
+    "canonical": "Image, Body",
+    "variants": [
+      "Image Body",
+      "Image, Body"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cognitive_impairment": {
+    "canonical": "Cognitive Impairment",
+    "variants": [
+      "Cognitive Impairment"
+    ],
+    "category": "train_vocabulary"
+  },
+  "outcome_fatal": {
+    "canonical": "Outcome, Fatal",
+    "variants": [
+      "Outcome Fatal",
+      "Outcome, Fatal"
+    ],
+    "category": "train_vocabulary"
+  },
+  "radiation_safety": {
+    "canonical": "Radiation Safety",
+    "variants": [
+      "Radiation Safety"
+    ],
+    "category": "train_vocabulary"
+  },
+  "coronary_computed_tomography_angiography": {
+    "canonical": "Coronary Computed Tomography Angiography",
+    "variants": [
+      "Coronary Computed Tomography Angiography"
+    ],
+    "category": "train_vocabulary"
+  },
+  "ct_angiography": {
+    "canonical": "CT Angiography",
+    "variants": [
+      "CT Angiography"
+    ],
+    "category": "train_vocabulary"
+  },
+  "marker_structural": {
+    "canonical": "Marker; Structural",
+    "variants": [
+      "Marker; Structural"
+    ],
+    "category": "train_vocabulary"
+  },
+  "fdg_pet_ct": {
+    "canonical": "FDG PET/CT",
+    "variants": [
+      "FDG PET/CT"
+    ],
+    "category": "train_vocabulary"
+  },
+  "inflammation": {
+    "canonical": "Inflammation",
+    "variants": [
+      "Inflammation"
+    ],
+    "category": "train_vocabulary"
+  },
+  "crohn_s_disease": {
+    "canonical": "Crohn's Disease",
+    "variants": [
+      "Crohn's Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "ulcerative_colitis_part_2_only": {
+    "canonical": "Ulcerative Colitis (Part 2 Only)",
+    "variants": [
+      "Ulcerative Colitis",
+      "Ulcerative Colitis (Part 2 Only)"
+    ],
+    "category": "train_vocabulary"
+  },
+  "pancreatitis": {
+    "canonical": "Pancreatitis",
+    "variants": [
+      "Pancreatitis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "ipmn": {
+    "canonical": "IPMN",
+    "variants": [
+      "IPMN"
+    ],
+    "category": "train_vocabulary"
+  },
+  "prostate_carcinoma_metastatic_to_the_bone": {
+    "canonical": "Prostate Carcinoma Metastatic to the Bone",
+    "variants": [
+      "Prostate Carcinoma Metastatic to the Bone"
+    ],
+    "category": "train_vocabulary"
+  },
+  "castration_resistant_prostate_cancer": {
+    "canonical": "Castration Resistant Prostate Cancer",
+    "variants": [
+      "Castration Resistant Prostate Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "acute_intestinal_ischemia": {
+    "canonical": "Acute Intestinal Ischemia",
+    "variants": [
+      "Acute Intestinal Ischemia"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hypothyroidism": {
+    "canonical": "Hypothyroidism",
+    "variants": [
+      "Hypothyroidism"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hernia": {
+    "canonical": "Hernia",
+    "variants": [
+      "Hernia"
+    ],
+    "category": "train_vocabulary"
+  },
+  "atrial_fibrillation": {
+    "canonical": "Atrial Fibrillation",
+    "variants": [
+      "Atrial Fibrillation"
+    ],
+    "category": "train_vocabulary"
+  },
+  "nsclc": {
+    "canonical": "Non-small Cell Lung Cancer",
+    "variants": [
+      "NSCLC",
+      "Non-small Cell Lung Cancer",
+      "non small cell lung cancer",
+      "non-small cell lung cancer"
+    ],
+    "category": "abbreviation"
+  },
+  "microvascular_angina": {
+    "canonical": "Microvascular Angina",
+    "variants": [
+      "Microvascular Angina"
+    ],
+    "category": "train_vocabulary"
+  },
+  "angina_pectoris": {
+    "canonical": "Angina Pectoris",
+    "variants": [
+      "Angina Pectoris"
+    ],
+    "category": "train_vocabulary"
+  },
+  "inflammatory_bowel_diseases": {
+    "canonical": "Inflammatory Bowel Diseases",
+    "variants": [
+      "Inflammatory Bowel Diseases"
+    ],
+    "category": "train_vocabulary"
+  },
+  "ulcerative_colitis": {
+    "canonical": "Ulcerative Colitis",
+    "variants": [
+      "Ulcerative Colitis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "rheumatoid_diseases": {
+    "canonical": "Rheumatoid Diseases",
+    "variants": [
+      "Rheumatoid Diseases"
+    ],
+    "category": "train_vocabulary"
+  },
+  "ankylosing_spondylitis": {
+    "canonical": "Ankylosing Spondylitis",
+    "variants": [
+      "Ankylosing Spondylitis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "psoriatic_arthritis": {
+    "canonical": "Psoriatic Arthritis",
+    "variants": [
+      "Psoriatic Arthritis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "pancreatic_neuroendocrine_tumor": {
+    "canonical": "Pancreatic Neuroendocrine Tumor",
+    "variants": [
+      "Pancreatic Neuroendocrine Tumor"
+    ],
+    "category": "train_vocabulary"
+  },
+  "pulmonary_nodule_solitary": {
+    "canonical": "Pulmonary Nodule, Solitary",
+    "variants": [
+      "Pulmonary Nodule Solitary",
+      "Pulmonary Nodule, Solitary"
+    ],
+    "category": "train_vocabulary"
+  },
+  "chest_pain": {
+    "canonical": "Chest Pain",
+    "variants": [
+      "Chest Pain"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cough": {
+    "canonical": "Cough",
+    "variants": [
+      "Cough"
+    ],
+    "category": "train_vocabulary"
+  },
+  "thoracic_diseases": {
+    "canonical": "Thoracic Diseases",
+    "variants": [
+      "Thoracic Diseases"
+    ],
+    "category": "train_vocabulary"
+  },
+  "lung_diseases": {
+    "canonical": "Lung Diseases",
+    "variants": [
+      "Lung Diseases"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hiv_infections": {
+    "canonical": "HIV Infections",
+    "variants": [
+      "HIV Infections"
+    ],
+    "category": "train_vocabulary"
+  },
+  "von_hippel_lindau_syndrome": {
+    "canonical": "Von Hippel-Lindau Syndrome",
+    "variants": [
+      "Von Hippel Lindau Syndrome",
+      "Von Hippel-Lindau Syndrome"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hippel_lindau_disease": {
+    "canonical": "Hippel-Lindau Disease",
+    "variants": [
+      "Hippel Lindau Disease",
+      "Hippel-Lindau Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hereditary_hemorrhagic_telangiectasia_hht": {
+    "canonical": "Hereditary Hemorrhagic Telangiectasia (HHT)",
+    "variants": [
+      "Hereditary Hemorrhagic Telangiectasia",
+      "Hereditary Hemorrhagic Telangiectasia (HHT)"
+    ],
+    "category": "train_vocabulary"
+  },
+  "primary_biliary_cirrhosis": {
+    "canonical": "Primary Biliary Cirrhosis",
+    "variants": [
+      "Primary Biliary Cirrhosis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "minor_head_injury": {
+    "canonical": "Minor Head Injury",
+    "variants": [
+      "Minor Head Injury"
+    ],
+    "category": "train_vocabulary"
+  },
+  "adult_giant_cell_glioblastoma": {
+    "canonical": "Adult Giant Cell Glioblastoma",
+    "variants": [
+      "Adult Giant Cell Glioblastoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "adult_glioblastoma": {
+    "canonical": "Adult Glioblastoma",
+    "variants": [
+      "Adult Glioblastoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "adult_gliosarcoma": {
+    "canonical": "Adult Gliosarcoma",
+    "variants": [
+      "Adult Gliosarcoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "male_breast_cancer": {
+    "canonical": "Male Breast Cancer",
+    "variants": [
+      "Male Breast Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "metastatic_squamous_neck_cancer_with_occult_primary_squamous_cell_carcinoma": {
+    "canonical": "Metastatic Squamous Neck Cancer With Occult Primary Squamous Cell Carcinoma",
+    "variants": [
+      "Metastatic Squamous Neck Cancer With Occult Primary Squamous Cell Carcinoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_adenoid_cystic_carcinoma_of_the_oral_cavity": {
+    "canonical": "Recurrent Adenoid Cystic Carcinoma of the Oral Cavity",
+    "variants": [
+      "Recurrent Adenoid Cystic Carcinoma of the Oral Cavity"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_adult_brain_tumor": {
+    "canonical": "Recurrent Adult Brain Tumor",
+    "variants": [
+      "Recurrent Adult Brain Tumor"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_basal_cell_carcinoma_of_the_lip": {
+    "canonical": "Recurrent Basal Cell Carcinoma of the Lip",
+    "variants": [
+      "Recurrent Basal Cell Carcinoma of the Lip"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_colon_cancer": {
+    "canonical": "Recurrent Colon Cancer",
+    "variants": [
+      "Recurrent Colon Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_esthesioneuroblastoma_of_the_paranasal_sinus_and_nasal_cavity": {
+    "canonical": "Recurrent Esthesioneuroblastoma of the Paranasal Sinus and Nasal Cavity",
+    "variants": [
+      "Recurrent Esthesioneuroblastoma of the Paranasal Sinus and Nasal Cavity"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_hypopharyngeal_cancer": {
+    "canonical": "Recurrent Hypopharyngeal Cancer",
+    "variants": [
+      "Recurrent Hypopharyngeal Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_inverted_papilloma_of_the_paranasal_sinus_and_nasal_cavity": {
+    "canonical": "Recurrent Inverted Papilloma of the Paranasal Sinus and Nasal Cavity",
+    "variants": [
+      "Recurrent Inverted Papilloma of the Paranasal Sinus and Nasal Cavity"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_laryngeal_cancer": {
+    "canonical": "Recurrent Laryngeal Cancer",
+    "variants": [
+      "Recurrent Laryngeal Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_lip_and_oral_cavity_cancer": {
+    "canonical": "Recurrent Lip and Oral Cavity Cancer",
+    "variants": [
+      "Recurrent Lip and Oral Cavity Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_lymphoepithelioma_of_the_nasopharynx": {
+    "canonical": "Recurrent Lymphoepithelioma of the Nasopharynx",
+    "variants": [
+      "Recurrent Lymphoepithelioma of the Nasopharynx"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_lymphoepithelioma_of_the_oropharynx": {
+    "canonical": "Recurrent Lymphoepithelioma of the Oropharynx",
+    "variants": [
+      "Recurrent Lymphoepithelioma of the Oropharynx"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_metastatic_squamous_neck_cancer_with_occult_primary": {
+    "canonical": "Recurrent Metastatic Squamous Neck Cancer With Occult Primary",
+    "variants": [
+      "Recurrent Metastatic Squamous Neck Cancer With Occult Primary"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_midline_lethal_granuloma_of_the_paranasal_sinus_and_nasal_cavity": {
+    "canonical": "Recurrent Midline Lethal Granuloma of the Paranasal Sinus and Nasal Cavity",
+    "variants": [
+      "Recurrent Midline Lethal Granuloma of the Paranasal Sinus and Nasal Cavity"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_mucoepidermoid_carcinoma_of_the_oral_cavity": {
+    "canonical": "Recurrent Mucoepidermoid Carcinoma of the Oral Cavity",
+    "variants": [
+      "Recurrent Mucoepidermoid Carcinoma of the Oral Cavity"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_nasopharyngeal_cancer": {
+    "canonical": "Recurrent Nasopharyngeal Cancer",
+    "variants": [
+      "Recurrent Nasopharyngeal Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_non_small_cell_lung_cancer": {
+    "canonical": "Recurrent Non-small Cell Lung Cancer",
+    "variants": [
+      "Recurrent Non small Cell Lung Cancer",
+      "Recurrent Non-small Cell Lung Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_oropharyngeal_cancer": {
+    "canonical": "Recurrent Oropharyngeal Cancer",
+    "variants": [
+      "Recurrent Oropharyngeal Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_pancreatic_cancer": {
+    "canonical": "Recurrent Pancreatic Cancer",
+    "variants": [
+      "Recurrent Pancreatic Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_paranasal_sinus_and_nasal_cavity_cancer": {
+    "canonical": "Recurrent Paranasal Sinus and Nasal Cavity Cancer",
+    "variants": [
+      "Recurrent Paranasal Sinus and Nasal Cavity Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_rectal_cancer": {
+    "canonical": "Recurrent Rectal Cancer",
+    "variants": [
+      "Recurrent Rectal Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_renal_cell_cancer": {
+    "canonical": "Recurrent Renal Cell Cancer",
+    "variants": [
+      "Recurrent Renal Cell Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_salivary_gland_cancer": {
+    "canonical": "Recurrent Salivary Gland Cancer",
+    "variants": [
+      "Recurrent Salivary Gland Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_iiia_breast_cancer": {
+    "canonical": "Stage IIIA Breast Cancer",
+    "variants": [
+      "Stage IIIA Breast Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_iiia_non_small_cell_lung_cancer": {
+    "canonical": "Stage IIIA Non-small Cell Lung Cancer",
+    "variants": [
+      "Stage IIIA Non small Cell Lung Cancer",
+      "Stage IIIA Non-small Cell Lung Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_iiib_breast_cancer": {
+    "canonical": "Stage IIIB Breast Cancer",
+    "variants": [
+      "Stage IIIB Breast Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_iiib_non_small_cell_lung_cancer": {
+    "canonical": "Stage IIIB Non-small Cell Lung Cancer",
+    "variants": [
+      "Stage IIIB Non small Cell Lung Cancer",
+      "Stage IIIB Non-small Cell Lung Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_iiic_breast_cancer": {
+    "canonical": "Stage IIIC Breast Cancer",
+    "variants": [
+      "Stage IIIC Breast Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_iv_breast_cancer": {
+    "canonical": "Stage IV Breast Cancer",
+    "variants": [
+      "Stage IV Breast Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_iv_non_small_cell_lung_cancer": {
+    "canonical": "Stage IV Non-small Cell Lung Cancer",
+    "variants": [
+      "Stage IV Non small Cell Lung Cancer",
+      "Stage IV Non-small Cell Lung Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_iv_pancreatic_cancer": {
+    "canonical": "Stage IV Pancreatic Cancer",
+    "variants": [
+      "Stage IV Pancreatic Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_iv_renal_cell_cancer": {
+    "canonical": "Stage IV Renal Cell Cancer",
+    "variants": [
+      "Stage IV Renal Cell Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_iva_colon_cancer": {
+    "canonical": "Stage IVA Colon Cancer",
+    "variants": [
+      "Stage IVA Colon Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_iva_rectal_cancer": {
+    "canonical": "Stage IVA Rectal Cancer",
+    "variants": [
+      "Stage IVA Rectal Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_iva_salivary_gland_cancer": {
+    "canonical": "Stage IVA Salivary Gland Cancer",
+    "variants": [
+      "Stage IVA Salivary Gland Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_ivb_colon_cancer": {
+    "canonical": "Stage IVB Colon Cancer",
+    "variants": [
+      "Stage IVB Colon Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_ivb_salivary_gland_cancer": {
+    "canonical": "Stage IVB Salivary Gland Cancer",
+    "variants": [
+      "Stage IVB Salivary Gland Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_ivc_salivary_gland_cancer": {
+    "canonical": "Stage IVC Salivary Gland Cancer",
+    "variants": [
+      "Stage IVC Salivary Gland Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "tongue_cancer": {
+    "canonical": "Tongue Cancer",
+    "variants": [
+      "Tongue Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "esophageal_cancer": {
+    "canonical": "Esophageal Cancer",
+    "variants": [
+      "Esophageal Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "miscellaneous_neoplasm": {
+    "canonical": "Miscellaneous Neoplasm",
+    "variants": [
+      "Miscellaneous Neoplasm"
+    ],
+    "category": "train_vocabulary"
+  },
+  "neoplasms": {
+    "canonical": "Neoplasms",
+    "variants": [
+      "Neoplasms"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cancer_of_pancreas": {
+    "canonical": "Cancer of Pancreas",
+    "variants": [
+      "Cancer of Pancreas"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cystic_renal_diseases": {
+    "canonical": "Cystic Renal Diseases",
+    "variants": [
+      "Cystic Renal Diseases"
+    ],
+    "category": "train_vocabulary"
+  },
+  "kidney_neoplasms": {
+    "canonical": "Kidney Neoplasms",
+    "variants": [
+      "Kidney Neoplasms"
+    ],
+    "category": "train_vocabulary"
+  },
+  "ards": {
+    "canonical": "ARDS",
+    "variants": [
+      "ARDS"
+    ],
+    "category": "train_vocabulary"
+  },
+  "smoking": {
+    "canonical": "Smoking",
+    "variants": [
+      "Smoking"
+    ],
+    "category": "train_vocabulary"
+  },
+  "radiation_exposure": {
+    "canonical": "Radiation Exposure",
+    "variants": [
+      "Radiation Exposure"
+    ],
+    "category": "train_vocabulary"
+  },
+  "parkinson_s_disease": {
+    "canonical": "Parkinson's Disease",
+    "variants": [
+      "Parkinson's Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "intravenous_infiltration": {
+    "canonical": "Intravenous Infiltration",
+    "variants": [
+      "Intravenous Infiltration"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cochlear_implants": {
+    "canonical": "Cochlear Implants",
+    "variants": [
+      "Cochlear Implants"
+    ],
+    "category": "train_vocabulary"
+  },
+  "chronic_stable_angina": {
+    "canonical": "Chronic Stable Angina",
+    "variants": [
+      "Chronic Stable Angina"
+    ],
+    "category": "train_vocabulary"
+  },
+  "thyroid_gland": {
+    "canonical": "Thyroid Gland",
+    "variants": [
+      "Thyroid Gland"
+    ],
+    "category": "train_vocabulary"
+  },
+  "uterine_cervical_neoplasms": {
+    "canonical": "Uterine Cervical Neoplasms",
+    "variants": [
+      "Uterine Cervical Neoplasms"
+    ],
+    "category": "train_vocabulary"
+  },
+  "endometrial_neoplasms": {
+    "canonical": "Endometrial Neoplasms",
+    "variants": [
+      "Endometrial Neoplasms"
+    ],
+    "category": "train_vocabulary"
+  },
+  "anus_neoplasms": {
+    "canonical": "Anus Neoplasms",
+    "variants": [
+      "Anus Neoplasms"
+    ],
+    "category": "train_vocabulary"
+  },
+  "rectal_neoplasms": {
+    "canonical": "Rectal Neoplasms",
+    "variants": [
+      "Rectal Neoplasms"
+    ],
+    "category": "train_vocabulary"
+  },
+  "rectum_cancer_recurrent": {
+    "canonical": "Rectum Cancer, Recurrent",
+    "variants": [
+      "Rectum Cancer Recurrent",
+      "Rectum Cancer, Recurrent"
+    ],
+    "category": "train_vocabulary"
+  },
+  "brachytherapy_radioisotope": {
+    "canonical": "Brachytherapy, Radioisotope",
+    "variants": [
+      "Brachytherapy Radioisotope",
+      "Brachytherapy, Radioisotope"
+    ],
+    "category": "train_vocabulary"
+  },
+  "contrast_media_dosing": {
+    "canonical": "Contrast Media Dosing",
+    "variants": [
+      "Contrast Media Dosing"
+    ],
+    "category": "train_vocabulary"
+  },
+  "appendicitis": {
+    "canonical": "Appendicitis",
+    "variants": [
+      "Appendicitis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "metastatic_seminoma": {
+    "canonical": "Metastatic Seminoma",
+    "variants": [
+      "Metastatic Seminoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "anal_cancer": {
+    "canonical": "Anal Cancer",
+    "variants": [
+      "Anal Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hypertension_portal": {
+    "canonical": "Hypertension, Portal",
+    "variants": [
+      "Hypertension Portal",
+      "Hypertension, Portal"
+    ],
+    "category": "train_vocabulary"
+  },
+  "thyroid_cancer": {
+    "canonical": "Thyroid Cancer",
+    "variants": [
+      "Thyroid Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "atherosclerosis": {
+    "canonical": "Atherosclerosis",
+    "variants": [
+      "Atherosclerosis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "angina": {
+    "canonical": "Angina",
+    "variants": [
+      "Angina"
+    ],
+    "category": "train_vocabulary"
+  },
+  "muscular_atrophy": {
+    "canonical": "Muscular Atrophy",
+    "variants": [
+      "Muscular Atrophy"
+    ],
+    "category": "train_vocabulary"
+  },
+  "immunomodulation": {
+    "canonical": "Immunomodulation",
+    "variants": [
+      "Immunomodulation"
+    ],
+    "category": "train_vocabulary"
+  },
+  "metastatic_solid_malignancies": {
+    "canonical": "Metastatic Solid Malignancies",
+    "variants": [
+      "Metastatic Solid Malignancies"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hodgkin_lymphoma": {
+    "canonical": "Hodgkin Lymphoma",
+    "variants": [
+      "Hodgkin Lymphoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "head_and_neck_squamous_cell_carcinoma": {
+    "canonical": "Head-and-neck Squamous Cell Carcinoma",
+    "variants": [
+      "Head and neck Squamous Cell Carcinoma",
+      "Head-and-neck Squamous Cell Carcinoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "oral_mucositis": {
+    "canonical": "Oral Mucositis",
+    "variants": [
+      "Oral Mucositis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "phobic_disorders": {
+    "canonical": "Phobic Disorders",
+    "variants": [
+      "Phobic Disorders"
+    ],
+    "category": "train_vocabulary"
+  },
+  "aortic_stenosis": {
+    "canonical": "Aortic Stenosis",
+    "variants": [
+      "Aortic Stenosis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "suicide_attempted": {
+    "canonical": "Suicide, Attempted",
+    "variants": [
+      "Suicide Attempted",
+      "Suicide, Attempted"
+    ],
+    "category": "train_vocabulary"
+  },
+  "medullary_sponge_kidney": {
+    "canonical": "Medullary Sponge Kidney",
+    "variants": [
+      "Medullary Sponge Kidney"
+    ],
+    "category": "train_vocabulary"
+  },
+  "echocardiography": {
+    "canonical": "Echocardiography",
+    "variants": [
+      "Echocardiography"
+    ],
+    "category": "train_vocabulary"
+  },
+  "medicine_emergency": {
+    "canonical": "Medicine, Emergency",
+    "variants": [
+      "Medicine Emergency",
+      "Medicine, Emergency"
+    ],
+    "category": "train_vocabulary"
+  },
+  "technology_assessment_biomedical": {
+    "canonical": "Technology Assessment, Biomedical",
+    "variants": [
+      "Technology Assessment Biomedical",
+      "Technology Assessment, Biomedical"
+    ],
+    "category": "train_vocabulary"
+  },
+  "heart_diseases": {
+    "canonical": "Heart Diseases",
+    "variants": [
+      "Heart Diseases"
+    ],
+    "category": "train_vocabulary"
+  },
+  "intracardiac_thrombus": {
+    "canonical": "Intracardiac Thrombus",
+    "variants": [
+      "Intracardiac Thrombus"
+    ],
+    "category": "train_vocabulary"
+  },
+  "liver_diseases": {
+    "canonical": "Liver Diseases",
+    "variants": [
+      "Liver Diseases"
+    ],
+    "category": "train_vocabulary"
+  },
+  "non_alcoholic_fatty_liver_disease": {
+    "canonical": "Non-Alcoholic Fatty Liver Disease",
+    "variants": [
+      "Non Alcoholic Fatty Liver Disease",
+      "Non-Alcoholic Fatty Liver Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "non_alcoholic_steatohepatitis": {
+    "canonical": "Non-Alcoholic Steatohepatitis",
+    "variants": [
+      "Non Alcoholic Steatohepatitis",
+      "Non-Alcoholic Steatohepatitis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cirrhosis": {
+    "canonical": "Cirrhosis",
+    "variants": [
+      "Cirrhosis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hemochromatosis": {
+    "canonical": "Hemochromatosis",
+    "variants": [
+      "Hemochromatosis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "viral_hepatitis": {
+    "canonical": "Viral Hepatitis",
+    "variants": [
+      "Viral Hepatitis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "autoimmune_hepatitis": {
+    "canonical": "Autoimmune Hepatitis",
+    "variants": [
+      "Autoimmune Hepatitis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "healthy_volunteer": {
+    "canonical": "Healthy Volunteer",
+    "variants": [
+      "Healthy Volunteer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "brain_mapping": {
+    "canonical": "Brain Mapping",
+    "variants": [
+      "Brain Mapping"
+    ],
+    "category": "train_vocabulary"
+  },
+  "craniocerebral_trauma": {
+    "canonical": "Craniocerebral Trauma",
+    "variants": [
+      "Craniocerebral Trauma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "magnetic_resonance_imaging": {
+    "canonical": "Magnetic Resonance Imaging",
+    "variants": [
+      "Magnetic Resonance Imaging"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cardiac_magnetic_resonance_imaging": {
+    "canonical": "Cardiac Magnetic Resonance Imaging",
+    "variants": [
+      "Cardiac Magnetic Resonance Imaging"
+    ],
+    "category": "train_vocabulary"
+  },
+  "deep_learning_2": {
+    "canonical": "Deep-Learning",
+    "variants": [
+      "Deep Learning",
+      "Deep-Learning"
+    ],
+    "category": "train_vocabulary"
+  },
+  "left_ventricular_ejection_fraction": {
+    "canonical": "Left Ventricular Ejection Fraction",
+    "variants": [
+      "Left Ventricular Ejection Fraction"
+    ],
+    "category": "train_vocabulary"
+  },
+  "lesion_in_body_region": {
+    "canonical": "Lesion in Body Region",
+    "variants": [
+      "Lesion in Body Region"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cushing_s_disease": {
+    "canonical": "Cushing's Disease",
+    "variants": [
+      "Cushing's Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cns_lesion": {
+    "canonical": "CNS Lesion",
+    "variants": [
+      "CNS Lesion"
+    ],
+    "category": "train_vocabulary"
+  },
+  "blood_brain_barrier_defect": {
+    "canonical": "Blood Brain Barrier Defect",
+    "variants": [
+      "Blood Brain Barrier Defect"
+    ],
+    "category": "train_vocabulary"
+  },
+  "normal_pressure_hydrocephalus": {
+    "canonical": "Normal Pressure Hydrocephalus",
+    "variants": [
+      "Normal Pressure Hydrocephalus"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hepatic_flow_changes": {
+    "canonical": "Hepatic Flow Changes",
+    "variants": [
+      "Hepatic Flow Changes"
+    ],
+    "category": "train_vocabulary"
+  },
+  "bradycardia": {
+    "canonical": "Bradycardia",
+    "variants": [
+      "Bradycardia"
+    ],
+    "category": "train_vocabulary"
+  },
+  "slow_heart_beat": {
+    "canonical": "Slow Heart Beat",
+    "variants": [
+      "Slow Heart Beat"
+    ],
+    "category": "train_vocabulary"
+  },
+  "intracerebral_haemorrhage_ich": {
+    "canonical": "Intracerebral Haemorrhage (ICH)",
+    "variants": [
+      "Intracerebral Haemorrhage",
+      "Intracerebral Haemorrhage (ICH)"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hypertension": {
+    "canonical": "Hypertension",
+    "variants": [
+      "Hypertension"
+    ],
+    "category": "train_vocabulary"
+  },
+  "scleroderma": {
+    "canonical": "Scleroderma",
+    "variants": [
+      "Scleroderma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recovery_period": {
+    "canonical": "Recovery Period",
+    "variants": [
+      "Recovery Period"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hypoxemia": {
+    "canonical": "Hypoxemia",
+    "variants": [
+      "Hypoxemia"
+    ],
+    "category": "train_vocabulary"
+  },
+  "patient_safety": {
+    "canonical": "Patient Safety",
+    "variants": [
+      "Patient Safety"
+    ],
+    "category": "train_vocabulary"
+  },
+  "intrauterine_growth_restriction": {
+    "canonical": "Intrauterine Growth Restriction",
+    "variants": [
+      "Intrauterine Growth Restriction"
+    ],
+    "category": "train_vocabulary"
+  },
+  "safety_of_mri": {
+    "canonical": "Safety of MRI",
+    "variants": [
+      "Safety of MRI"
+    ],
+    "category": "train_vocabulary"
+  },
+  "kidney_function_tests": {
+    "canonical": "Kidney Function Tests",
+    "variants": [
+      "Kidney Function Tests"
+    ],
+    "category": "train_vocabulary"
+  },
+  "aortic_aneurysm": {
+    "canonical": "Aortic Aneurysm",
+    "variants": [
+      "Aortic Aneurysm"
+    ],
+    "category": "train_vocabulary"
+  },
+  "bicuspid_aortic_valve": {
+    "canonical": "Bicuspid Aortic Valve",
+    "variants": [
+      "Bicuspid Aortic Valve"
+    ],
+    "category": "train_vocabulary"
+  },
+  "marfan_syndrome": {
+    "canonical": "Marfan Syndrome",
+    "variants": [
+      "Marfan Syndrome"
+    ],
+    "category": "train_vocabulary"
+  },
+  "aortic_dilatation": {
+    "canonical": "Aortic Dilatation",
+    "variants": [
+      "Aortic Dilatation"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cervical_spondylosis": {
+    "canonical": "Cervical Spondylosis",
+    "variants": [
+      "Cervical Spondylosis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "ischemic_cardiomyopathy": {
+    "canonical": "Ischemic Cardiomyopathy",
+    "variants": [
+      "Ischemic Cardiomyopathy"
+    ],
+    "category": "train_vocabulary"
+  },
+  "healthy_volunteers": {
+    "canonical": "Healthy Volunteers",
+    "variants": [
+      "Healthy Volunteers"
+    ],
+    "category": "train_vocabulary"
+  },
+  "glioblastoma": {
+    "canonical": "Glioblastoma",
+    "variants": [
+      "Glioblastoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "gliosarcoma": {
+    "canonical": "Gliosarcoma",
+    "variants": [
+      "Gliosarcoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "breast_cancer_female": {
+    "canonical": "Breast Cancer Female",
+    "variants": [
+      "Breast Cancer Female"
+    ],
+    "category": "train_vocabulary"
+  },
+  "node_positive_breast_cancer": {
+    "canonical": "Node-positive Breast Cancer",
+    "variants": [
+      "Node positive Breast Cancer",
+      "Node-positive Breast Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "sentinel_lymph_node": {
+    "canonical": "Sentinel Lymph Node",
+    "variants": [
+      "Sentinel Lymph Node"
+    ],
+    "category": "train_vocabulary"
+  },
+  "obesity_visceral": {
+    "canonical": "Obesity, Visceral",
+    "variants": [
+      "Obesity Visceral",
+      "Obesity, Visceral"
+    ],
+    "category": "train_vocabulary"
+  },
+  "obesity_endocrine": {
+    "canonical": "Obesity; Endocrine",
+    "variants": [
+      "Obesity; Endocrine"
+    ],
+    "category": "train_vocabulary"
+  },
+  "metastatic_carcinoma": {
+    "canonical": "Metastatic Carcinoma",
+    "variants": [
+      "Metastatic Carcinoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "malignant_glioma": {
+    "canonical": "Malignant Glioma",
+    "variants": [
+      "Malignant Glioma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "systolic_heart_failure": {
+    "canonical": "Systolic Heart Failure",
+    "variants": [
+      "Systolic Heart Failure"
+    ],
+    "category": "train_vocabulary"
+  },
+  "dysynchrony": {
+    "canonical": "Dysynchrony",
+    "variants": [
+      "Dysynchrony"
+    ],
+    "category": "train_vocabulary"
+  },
+  "image_guidance": {
+    "canonical": "Image Guidance",
+    "variants": [
+      "Image Guidance"
+    ],
+    "category": "train_vocabulary"
+  },
+  "digital_twins": {
+    "canonical": "Digital Twins",
+    "variants": [
+      "Digital Twins"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cardiac_resynchronization_therapy": {
+    "canonical": "Cardiac Resynchronization Therapy",
+    "variants": [
+      "Cardiac Resynchronization Therapy"
+    ],
+    "category": "train_vocabulary"
+  },
+  "acute_stress_reaction": {
+    "canonical": "Acute Stress Reaction",
+    "variants": [
+      "Acute Stress Reaction"
+    ],
+    "category": "train_vocabulary"
+  },
+  "lumbar_disc_herniation": {
+    "canonical": "Lumbar Disc Herniation",
+    "variants": [
+      "Lumbar Disc Herniation"
+    ],
+    "category": "train_vocabulary"
+  },
+  "multimodal_brain_function": {
+    "canonical": "Multimodal Brain Function",
+    "variants": [
+      "Multimodal Brain Function"
+    ],
+    "category": "train_vocabulary"
+  },
+  "analgesia_mechanism": {
+    "canonical": "Analgesia Mechanism",
+    "variants": [
+      "Analgesia Mechanism"
+    ],
+    "category": "train_vocabulary"
+  },
+  "lever_positioning_manipulation": {
+    "canonical": "Lever Positioning Manipulation",
+    "variants": [
+      "Lever Positioning Manipulation"
+    ],
+    "category": "train_vocabulary"
+  },
+  "genital_neoplasms_male": {
+    "canonical": "Genital Neoplasms, Male",
+    "variants": [
+      "Genital Neoplasms Male",
+      "Genital Neoplasms, Male"
+    ],
+    "category": "train_vocabulary"
+  },
+  "urogenital_neoplasms": {
+    "canonical": "Urogenital Neoplasms",
+    "variants": [
+      "Urogenital Neoplasms"
+    ],
+    "category": "train_vocabulary"
+  },
+  "neoplasms_by_site": {
+    "canonical": "Neoplasms by Site",
+    "variants": [
+      "Neoplasms by Site"
+    ],
+    "category": "train_vocabulary"
+  },
+  "genital_diseases_male": {
+    "canonical": "Genital Diseases, Male",
+    "variants": [
+      "Genital Diseases Male",
+      "Genital Diseases, Male"
+    ],
+    "category": "train_vocabulary"
+  },
+  "prostatic_disease": {
+    "canonical": "Prostatic Disease",
+    "variants": [
+      "Prostatic Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cardiac_complications": {
+    "canonical": "Cardiac Complications",
+    "variants": [
+      "Cardiac Complications"
+    ],
+    "category": "train_vocabulary"
+  },
+  "myocarditis": {
+    "canonical": "Myocarditis",
+    "variants": [
+      "Myocarditis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "myocarditis_acute": {
+    "canonical": "Myocarditis Acute",
+    "variants": [
+      "Myocarditis Acute"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cerebral_metastases": {
+    "canonical": "Cerebral Metastases",
+    "variants": [
+      "Cerebral Metastases"
+    ],
+    "category": "train_vocabulary"
+  },
+  "pulmonary_arterial_hypertension": {
+    "canonical": "Pulmonary Arterial Hypertension",
+    "variants": [
+      "Pulmonary Arterial Hypertension"
+    ],
+    "category": "train_vocabulary"
+  },
+  "temporomandibular_joint_disorders": {
+    "canonical": "Temporomandibular Joint Disorders",
+    "variants": [
+      "Temporomandibular Joint Disorders"
+    ],
+    "category": "train_vocabulary"
+  },
+  "magnetic_resonance_image": {
+    "canonical": "Magnetic Resonance Image",
+    "variants": [
+      "Magnetic Resonance Image"
+    ],
+    "category": "train_vocabulary"
+  },
+  "handheld_ultrasound": {
+    "canonical": "Handheld Ultrasound",
+    "variants": [
+      "Handheld Ultrasound"
+    ],
+    "category": "train_vocabulary"
+  },
+  "early_stage_breast_cancer": {
+    "canonical": "Early-stage Breast Cancer",
+    "variants": [
+      "Early stage Breast Cancer",
+      "Early-stage Breast Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "st_segment_elevation_myocardial_infarction_stemi": {
+    "canonical": "ST-segment Elevation Myocardial Infarction (STEMI)",
+    "variants": [
+      "ST segment Elevation Myocardial Infarction (STEMI)",
+      "ST-segment Elevation Myocardial Infarction",
+      "ST-segment Elevation Myocardial Infarction (STEMI)"
+    ],
+    "category": "train_vocabulary"
+  },
+  "squamous_cell_carcinoma_of_the_penis": {
+    "canonical": "Squamous Cell Carcinoma of the Penis",
+    "variants": [
+      "Squamous Cell Carcinoma of the Penis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "pathologic_complete_response": {
+    "canonical": "Pathologic Complete Response",
+    "variants": [
+      "Pathologic Complete Response"
+    ],
+    "category": "train_vocabulary"
+  },
+  "depressive_disorder_major": {
+    "canonical": "Depressive Disorder, Major",
+    "variants": [
+      "Depressive Disorder Major",
+      "Depressive Disorder, Major"
+    ],
+    "category": "train_vocabulary"
+  },
+  "pre_eclampsia": {
+    "canonical": "Pre-Eclampsia",
+    "variants": [
+      "Pre Eclampsia",
+      "Pre-Eclampsia"
+    ],
+    "category": "train_vocabulary"
+  },
+  "fetal_growth_retardation": {
+    "canonical": "Fetal Growth Retardation",
+    "variants": [
+      "Fetal Growth Retardation"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cervical_cancer": {
+    "canonical": "Cervical Cancer",
+    "variants": [
+      "Cervical Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "lumbar_spine_instability": {
+    "canonical": "Lumbar Spine Instability",
+    "variants": [
+      "Lumbar Spine Instability"
+    ],
+    "category": "train_vocabulary"
+  },
+  "small_bowel_crohn_39_s_disease": {
+    "canonical": "Small Bowel Crohn&#39;s Disease",
+    "variants": [
+      "Small Bowel Crohn&#39;s Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "liver_dysfunction": {
+    "canonical": "Liver Dysfunction",
+    "variants": [
+      "Liver Dysfunction"
+    ],
+    "category": "train_vocabulary"
+  },
+  "gulf_war_syndrome": {
+    "canonical": "Gulf War Syndrome",
+    "variants": [
+      "Gulf War Syndrome"
+    ],
+    "category": "train_vocabulary"
+  },
+  "alzheimer_disease": {
+    "canonical": "Alzheimer Disease",
+    "variants": [
+      "Alzheimer Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "st_elevation_stemi_myocardial_infarction": {
+    "canonical": "ST Elevation (STEMI) Myocardial Infarction",
+    "variants": [
+      "ST Elevation  Myocardial Infarction",
+      "ST Elevation (STEMI) Myocardial Infarction"
+    ],
+    "category": "train_vocabulary"
+  },
+  "multiple_sclerosis_relapsing_remitting": {
+    "canonical": "Multiple Sclerosis, Relapsing-Remitting",
+    "variants": [
+      "Multiple Sclerosis Relapsing-Remitting",
+      "Multiple Sclerosis, Relapsing Remitting",
+      "Multiple Sclerosis, Relapsing-Remitting"
+    ],
+    "category": "train_vocabulary"
+  },
+  "mindfulness": {
+    "canonical": "Mindfulness",
+    "variants": [
+      "Mindfulness"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stress": {
+    "canonical": "Stress",
+    "variants": [
+      "Stress"
+    ],
+    "category": "train_vocabulary"
+  },
+  "mood": {
+    "canonical": "Mood",
+    "variants": [
+      "Mood"
+    ],
+    "category": "train_vocabulary"
+  },
+  "working_memory": {
+    "canonical": "Working Memory",
+    "variants": [
+      "Working Memory"
+    ],
+    "category": "train_vocabulary"
+  },
+  "parkinson_39_s_disease": {
+    "canonical": "Parkinson&#39;s Disease",
+    "variants": [
+      "Parkinson&#39;s Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "gadolinium": {
+    "canonical": "Gadolinium",
+    "variants": [
+      "Gadolinium"
+    ],
+    "category": "train_vocabulary"
+  },
+  "multihance": {
+    "canonical": "MultiHance",
+    "variants": [
+      "MultiHance"
+    ],
+    "category": "train_vocabulary"
+  },
+  "dotarem": {
+    "canonical": "Dotarem",
+    "variants": [
+      "Dotarem"
+    ],
+    "category": "train_vocabulary"
+  },
+  "gadolinium_retention": {
+    "canonical": "Gadolinium Retention",
+    "variants": [
+      "Gadolinium Retention"
+    ],
+    "category": "train_vocabulary"
+  },
+  "muscular_dystrophies": {
+    "canonical": "Muscular Dystrophies",
+    "variants": [
+      "Muscular Dystrophies"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cardiac_fibrosis": {
+    "canonical": "Cardiac Fibrosis",
+    "variants": [
+      "Cardiac Fibrosis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "genetic_diseases_inborn": {
+    "canonical": "Genetic Diseases, Inborn",
+    "variants": [
+      "Genetic Diseases Inborn",
+      "Genetic Diseases, Inborn"
+    ],
+    "category": "train_vocabulary"
+  },
+  "musculoskeletal_diseases": {
+    "canonical": "Musculoskeletal Diseases",
+    "variants": [
+      "Musculoskeletal Diseases"
+    ],
+    "category": "train_vocabulary"
+  },
+  "localised_prostate_cancer": {
+    "canonical": "Localised Prostate Cancer",
+    "variants": [
+      "Localised Prostate Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "locally_advanced_prostate_cancer": {
+    "canonical": "Locally Advanced Prostate Cancer",
+    "variants": [
+      "Locally Advanced Prostate Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "locally_recurrent_prostate_cancer": {
+    "canonical": "Locally Recurrent Prostate Cancer",
+    "variants": [
+      "Locally Recurrent Prostate Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "benign_prostatic_hyperplasia": {
+    "canonical": "Benign Prostatic Hyperplasia",
+    "variants": [
+      "Benign Prostatic Hyperplasia"
+    ],
+    "category": "train_vocabulary"
+  },
+  "nonst_elevation_myocardial_infarction": {
+    "canonical": "NonST Elevation Myocardial Infarction",
+    "variants": [
+      "NonST Elevation Myocardial Infarction"
+    ],
+    "category": "train_vocabulary"
+  },
+  "virtual_reality": {
+    "canonical": "Virtual Reality",
+    "variants": [
+      "Virtual Reality"
+    ],
+    "category": "train_vocabulary"
+  },
+  "paediatrics": {
+    "canonical": "Paediatrics",
+    "variants": [
+      "Paediatrics"
+    ],
+    "category": "train_vocabulary"
+  },
+  "radiology": {
+    "canonical": "Radiology",
+    "variants": [
+      "Radiology"
+    ],
+    "category": "train_vocabulary"
+  },
+  "breast_neoplasm": {
+    "canonical": "Breast Neoplasm",
+    "variants": [
+      "Breast Neoplasm"
+    ],
+    "category": "train_vocabulary"
+  },
+  "osteoarthritis_knee": {
+    "canonical": "Osteoarthritis, Knee",
+    "variants": [
+      "Osteoarthritis Knee",
+      "Osteoarthritis, Knee"
+    ],
+    "category": "train_vocabulary"
+  },
+  "brain_injuries": {
+    "canonical": "Brain Injuries",
+    "variants": [
+      "Brain Injuries"
+    ],
+    "category": "train_vocabulary"
+  },
+  "oropharynx_cancer": {
+    "canonical": "Oropharynx Cancer",
+    "variants": [
+      "Oropharynx Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "tonsil_cancer": {
+    "canonical": "Tonsil Cancer",
+    "variants": [
+      "Tonsil Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "base_of_the_tongue_tumor": {
+    "canonical": "Base of the Tongue Tumor",
+    "variants": [
+      "Base of the Tongue Tumor"
+    ],
+    "category": "train_vocabulary"
+  },
+  "tonsil_hypertrophy": {
+    "canonical": "Tonsil Hypertrophy",
+    "variants": [
+      "Tonsil Hypertrophy"
+    ],
+    "category": "train_vocabulary"
+  },
+  "tonsil_ulcer": {
+    "canonical": "Tonsil Ulcer",
+    "variants": [
+      "Tonsil Ulcer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "tonsil_neoplasm": {
+    "canonical": "Tonsil Neoplasm",
+    "variants": [
+      "Tonsil Neoplasm"
+    ],
+    "category": "train_vocabulary"
+  },
+  "tonsil_lymphoma": {
+    "canonical": "Tonsil Lymphoma",
+    "variants": [
+      "Tonsil Lymphoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "base_of_tongue_carcinoma": {
+    "canonical": "Base of Tongue Carcinoma",
+    "variants": [
+      "Base of Tongue Carcinoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hepatic_disease": {
+    "canonical": "Hepatic Disease",
+    "variants": [
+      "Hepatic Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "genu_varum": {
+    "canonical": "Genu Varum",
+    "variants": [
+      "Genu Varum"
+    ],
+    "category": "train_vocabulary"
+  },
+  "football_players": {
+    "canonical": "Football Players",
+    "variants": [
+      "Football Players"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hernia_incisional": {
+    "canonical": "Hernia, Incisional",
+    "variants": [
+      "Hernia Incisional",
+      "Hernia, Incisional"
+    ],
+    "category": "train_vocabulary"
+  },
+  "patients": {
+    "canonical": "Patients",
+    "variants": [
+      "Patients"
+    ],
+    "category": "train_vocabulary"
+  },
+  "multiple_sclerosis": {
+    "canonical": "Multiple Sclerosis",
+    "variants": [
+      "Multiple Sclerosis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "intubation_intratracheal": {
+    "canonical": "Intubation, Intratracheal",
+    "variants": [
+      "Intubation Intratracheal",
+      "Intubation, Intratracheal"
+    ],
+    "category": "train_vocabulary"
+  },
+  "behavior": {
+    "canonical": "Behavior",
+    "variants": [
+      "Behavior"
+    ],
+    "category": "train_vocabulary"
+  },
+  "psychological_distress": {
+    "canonical": "Psychological Distress",
+    "variants": [
+      "Psychological Distress"
+    ],
+    "category": "train_vocabulary"
+  },
+  "anxiety": {
+    "canonical": "Anxiety",
+    "variants": [
+      "Anxiety"
+    ],
+    "category": "train_vocabulary"
+  },
+  "internet_gaming_disorder": {
+    "canonical": "Internet Gaming Disorder",
+    "variants": [
+      "Internet Gaming Disorder"
+    ],
+    "category": "train_vocabulary"
+  },
+  "atelectasis": {
+    "canonical": "Atelectasis",
+    "variants": [
+      "Atelectasis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "women_between_18_to_50_years_old": {
+    "canonical": "Women (Between 18 to 50 Years Old)",
+    "variants": [
+      "Women",
+      "Women (Between 18 to 50 Years Old)"
+    ],
+    "category": "train_vocabulary"
+  },
+  "sacro_iliac_joints": {
+    "canonical": "Sacro-iliac Joints",
+    "variants": [
+      "Sacro iliac Joints",
+      "Sacro-iliac Joints"
+    ],
+    "category": "train_vocabulary"
+  },
+  "inflammatory_lesions": {
+    "canonical": "Inflammatory Lesions",
+    "variants": [
+      "Inflammatory Lesions"
+    ],
+    "category": "train_vocabulary"
+  },
+  "structural_lesions": {
+    "canonical": "Structural Lesions",
+    "variants": [
+      "Structural Lesions"
+    ],
+    "category": "train_vocabulary"
+  },
+  "axial_spondyloarthritis": {
+    "canonical": "Axial Spondyloarthritis",
+    "variants": [
+      "Axial Spondyloarthritis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "normal_physiology": {
+    "canonical": "Normal Physiology",
+    "variants": [
+      "Normal Physiology"
+    ],
+    "category": "train_vocabulary"
+  },
+  "inflammatory_cardiomyopathy": {
+    "canonical": "Inflammatory Cardiomyopathy",
+    "variants": [
+      "Inflammatory Cardiomyopathy"
+    ],
+    "category": "train_vocabulary"
+  },
+  "sarcoidosis": {
+    "canonical": "Sarcoidosis",
+    "variants": [
+      "Sarcoidosis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "takotsubo_cardiomyopathy": {
+    "canonical": "Takotsubo Cardiomyopathy",
+    "variants": [
+      "Takotsubo Cardiomyopathy"
+    ],
+    "category": "train_vocabulary"
+  },
+  "reversible_coronary_ischaemia": {
+    "canonical": "Reversible Coronary Ischaemia",
+    "variants": [
+      "Reversible Coronary Ischaemia"
+    ],
+    "category": "train_vocabulary"
+  },
+  "overweight": {
+    "canonical": "Overweight",
+    "variants": [
+      "Overweight"
+    ],
+    "category": "train_vocabulary"
+  },
+  "dilated_cardiomyopathy": {
+    "canonical": "Dilated Cardiomyopathy",
+    "variants": [
+      "Dilated Cardiomyopathy"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hypertrophic_cardiomyopathy": {
+    "canonical": "Hypertrophic Cardiomyopathy",
+    "variants": [
+      "Hypertrophic Cardiomyopathy"
+    ],
+    "category": "train_vocabulary"
+  },
+  "adenocarcinoma_of_the_prostate": {
+    "canonical": "Adenocarcinoma of the Prostate",
+    "variants": [
+      "Adenocarcinoma of the Prostate"
+    ],
+    "category": "train_vocabulary"
+  },
+  "recurrent_prostate_cancer": {
+    "canonical": "Recurrent Prostate Cancer",
+    "variants": [
+      "Recurrent Prostate Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_i_prostate_cancer": {
+    "canonical": "Stage I Prostate Cancer",
+    "variants": [
+      "Stage I Prostate Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_iia_prostate_cancer": {
+    "canonical": "Stage IIA Prostate Cancer",
+    "variants": [
+      "Stage IIA Prostate Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "stage_iib_prostate_cancer": {
+    "canonical": "Stage IIB Prostate Cancer",
+    "variants": [
+      "Stage IIB Prostate Cancer"
+    ],
+    "category": "train_vocabulary"
+  },
+  "brown_adipose_tissue": {
+    "canonical": "Brown Adipose Tissue",
+    "variants": [
+      "Brown Adipose Tissue"
+    ],
+    "category": "train_vocabulary"
+  },
+  "mild_cognitive_impairment": {
+    "canonical": "Mild Cognitive Impairment",
+    "variants": [
+      "Mild Cognitive Impairment"
+    ],
+    "category": "train_vocabulary"
+  },
+  "movement_disorders": {
+    "canonical": "Movement Disorders",
+    "variants": [
+      "Movement Disorders"
+    ],
+    "category": "train_vocabulary"
+  },
+  "orbital_tumor": {
+    "canonical": "Orbital Tumor",
+    "variants": [
+      "Orbital Tumor"
+    ],
+    "category": "train_vocabulary"
+  },
+  "orbital_pseudotumor": {
+    "canonical": "Orbital Pseudotumor",
+    "variants": [
+      "Orbital Pseudotumor"
+    ],
+    "category": "train_vocabulary"
+  },
+  "retinoblastoma": {
+    "canonical": "Retinoblastoma",
+    "variants": [
+      "Retinoblastoma"
+    ],
+    "category": "train_vocabulary"
+  },
+  "malaria": {
+    "canonical": "Malaria",
+    "variants": [
+      "Malaria"
+    ],
+    "category": "train_vocabulary"
+  },
+  "mri_imaging": {
+    "canonical": "MRI Imaging",
+    "variants": [
+      "MRI Imaging"
+    ],
+    "category": "train_vocabulary"
+  },
+  "neurocognitive_deficits": {
+    "canonical": "Neurocognitive Deficits",
+    "variants": [
+      "Neurocognitive Deficits"
+    ],
+    "category": "train_vocabulary"
+  },
+  "chronic_kidney_diseases": {
+    "canonical": "Chronic Kidney Diseases",
+    "variants": [
+      "Chronic Kidney Diseases"
+    ],
+    "category": "train_vocabulary"
+  },
+  "behavior_problem": {
+    "canonical": "Behavior Problem",
+    "variants": [
+      "Behavior Problem"
+    ],
+    "category": "train_vocabulary"
+  },
+  "gilles_de_la_tourette_syndrome": {
+    "canonical": "Gilles de la Tourette Syndrome",
+    "variants": [
+      "Gilles de la Tourette Syndrome"
+    ],
+    "category": "train_vocabulary"
+  },
+  "tourette_syndrome": {
+    "canonical": "Tourette Syndrome",
+    "variants": [
+      "Tourette Syndrome"
+    ],
+    "category": "train_vocabulary"
+  },
+  "neonatal_encephalopathy": {
+    "canonical": "Neonatal Encephalopathy",
+    "variants": [
+      "Neonatal Encephalopathy"
+    ],
+    "category": "train_vocabulary"
+  },
+  "specific_phobia": {
+    "canonical": "Specific Phobia",
+    "variants": [
+      "Specific Phobia"
+    ],
+    "category": "train_vocabulary"
+  },
+  "psychogenic_non_epileptic_seizures": {
+    "canonical": "Psychogenic Non-epileptic Seizures",
+    "variants": [
+      "Psychogenic Non epileptic Seizures",
+      "Psychogenic Non-epileptic Seizures"
+    ],
+    "category": "train_vocabulary"
+  },
+  "brain_tumor": {
+    "canonical": "Brain Tumor",
+    "variants": [
+      "Brain Tumor"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cardiovascular_diseases": {
+    "canonical": "Cardiovascular Diseases",
+    "variants": [
+      "Cardiovascular Diseases"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hypercholesterolemia": {
+    "canonical": "Hypercholesterolemia",
+    "variants": [
+      "Hypercholesterolemia"
+    ],
+    "category": "train_vocabulary"
+  },
+  "type_2_diabetes": {
+    "canonical": "Type 2 Diabetes",
+    "variants": [
+      "Type 2 Diabetes"
+    ],
+    "category": "train_vocabulary"
+  },
+  "metabolic_syndrome": {
+    "canonical": "Metabolic Syndrome",
+    "variants": [
+      "Metabolic Syndrome"
+    ],
+    "category": "train_vocabulary"
+  },
+  "migraine": {
+    "canonical": "Migraine",
+    "variants": [
+      "Migraine"
+    ],
+    "category": "train_vocabulary"
+  },
+  "lymphoma_non_hodgkin": {
+    "canonical": "Lymphoma, Non-Hodgkin",
+    "variants": [
+      "Lymphoma Non-Hodgkin",
+      "Lymphoma, Non Hodgkin",
+      "Lymphoma, Non-Hodgkin"
+    ],
+    "category": "train_vocabulary"
+  },
+  "central_nervous_system_neoplasms": {
+    "canonical": "Central Nervous System Neoplasms",
+    "variants": [
+      "Central Nervous System Neoplasms"
+    ],
+    "category": "train_vocabulary"
+  },
+  "clinically_isolated_syndrome": {
+    "canonical": "Clinically Isolated Syndrome",
+    "variants": [
+      "Clinically Isolated Syndrome"
+    ],
+    "category": "train_vocabulary"
+  },
+  "myocardial_fibrosis": {
+    "canonical": "Myocardial Fibrosis",
+    "variants": [
+      "Myocardial Fibrosis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "pelvic_organ_prolapse": {
+    "canonical": "Pelvic Organ Prolapse",
+    "variants": [
+      "Pelvic Organ Prolapse"
+    ],
+    "category": "train_vocabulary"
+  },
+  "obsessive_compulsive_disorder": {
+    "canonical": "Obsessive-Compulsive Disorder",
+    "variants": [
+      "Obsessive Compulsive Disorder",
+      "Obsessive-Compulsive Disorder"
+    ],
+    "category": "train_vocabulary"
+  },
+  "prematurity": {
+    "canonical": "Prematurity",
+    "variants": [
+      "Prematurity"
+    ],
+    "category": "train_vocabulary"
+  },
+  "magnetic_field_exposure": {
+    "canonical": "Magnetic Field Exposure",
+    "variants": [
+      "Magnetic Field Exposure"
+    ],
+    "category": "train_vocabulary"
+  },
+  "sedation_complication": {
+    "canonical": "Sedation Complication",
+    "variants": [
+      "Sedation Complication"
+    ],
+    "category": "train_vocabulary"
+  },
+  "dorsal_root_ganglion": {
+    "canonical": "Dorsal Root Ganglion",
+    "variants": [
+      "Dorsal Root Ganglion"
+    ],
+    "category": "train_vocabulary"
+  },
+  "dementia": {
+    "canonical": "Dementia",
+    "variants": [
+      "Dementia"
+    ],
+    "category": "train_vocabulary"
+  },
+  "affective_disorders": {
+    "canonical": "Affective Disorders",
+    "variants": [
+      "Affective Disorders"
+    ],
+    "category": "train_vocabulary"
+  },
+  "osteoarthritis": {
+    "canonical": "Osteoarthritis",
+    "variants": [
+      "Osteoarthritis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cardiac_mri": {
+    "canonical": "Cardiac MRI",
+    "variants": [
+      "Cardiac MRI"
+    ],
+    "category": "train_vocabulary"
+  },
+  "lactose_intolerance_adult_type": {
+    "canonical": "Lactose Intolerance, Adult Type",
+    "variants": [
+      "Lactose Intolerance Adult Type",
+      "Lactose Intolerance, Adult Type"
+    ],
+    "category": "train_vocabulary"
+  },
+  "tumor_brain": {
+    "canonical": "Tumor, Brain",
+    "variants": [
+      "Tumor Brain",
+      "Tumor, Brain"
+    ],
+    "category": "train_vocabulary"
+  },
+  "educational_problems": {
+    "canonical": "Educational Problems",
+    "variants": [
+      "Educational Problems"
+    ],
+    "category": "train_vocabulary"
+  },
+  "atrial_septal_defect": {
+    "canonical": "Atrial Septal Defect",
+    "variants": [
+      "Atrial Septal Defect"
+    ],
+    "category": "train_vocabulary"
+  },
+  "carotid_stenosis": {
+    "canonical": "Carotid Stenosis",
+    "variants": [
+      "Carotid Stenosis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "trigeminal_neuralgia_idiopathic": {
+    "canonical": "Trigeminal Neuralgia, Idiopathic",
+    "variants": [
+      "Trigeminal Neuralgia Idiopathic",
+      "Trigeminal Neuralgia, Idiopathic"
+    ],
+    "category": "train_vocabulary"
+  },
+  "postherpetic_neuralgia_trigeminal_etiology": {
+    "canonical": "Postherpetic; Neuralgia, Trigeminal (Etiology)",
+    "variants": [
+      "Postherpetic; Neuralgia Trigeminal (Etiology)",
+      "Postherpetic; Neuralgia, Trigeminal",
+      "Postherpetic; Neuralgia, Trigeminal (Etiology)"
+    ],
+    "category": "train_vocabulary"
+  },
+  "glossopharyngeal_neuralgia": {
+    "canonical": "Glossopharyngeal Neuralgia",
+    "variants": [
+      "Glossopharyngeal Neuralgia"
+    ],
+    "category": "train_vocabulary"
+  },
+  "atypical_facial_pain": {
+    "canonical": "Atypical Facial Pain",
+    "variants": [
+      "Atypical Facial Pain"
+    ],
+    "category": "train_vocabulary"
+  },
+  "kawasaki_disease": {
+    "canonical": "Kawasaki Disease",
+    "variants": [
+      "Kawasaki Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "heart_disease": {
+    "canonical": "Heart Disease",
+    "variants": [
+      "Heart Disease"
+    ],
+    "category": "train_vocabulary"
+  },
+  "malignant_brain_tumors": {
+    "canonical": "Malignant Brain Tumors",
+    "variants": [
+      "Malignant Brain Tumors"
+    ],
+    "category": "train_vocabulary"
+  },
+  "breech_fetal_presentation": {
+    "canonical": "Breech Fetal Presentation",
+    "variants": [
+      "Breech Fetal Presentation"
+    ],
+    "category": "train_vocabulary"
+  },
+  "nash_nonalcoholic_steatohepatitis": {
+    "canonical": "NASH - Nonalcoholic Steatohepatitis",
+    "variants": [
+      "NASH   Nonalcoholic Steatohepatitis",
+      "NASH - Nonalcoholic Steatohepatitis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "nafld": {
+    "canonical": "NAFLD",
+    "variants": [
+      "NAFLD"
+    ],
+    "category": "train_vocabulary"
+  },
+  "endometriosis": {
+    "canonical": "Endometriosis",
+    "variants": [
+      "Endometriosis"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cardiomyopathies": {
+    "canonical": "Cardiomyopathies",
+    "variants": [
+      "Cardiomyopathies"
+    ],
+    "category": "train_vocabulary"
+  },
+  "hypertrophy_left_ventricular": {
+    "canonical": "Hypertrophy, Left Ventricular",
+    "variants": [
+      "Hypertrophy Left Ventricular",
+      "Hypertrophy, Left Ventricular"
+    ],
+    "category": "train_vocabulary"
+  },
+  "magnetic_resonance_imaging_examination": {
+    "canonical": "Magnetic Resonance Imaging Examination",
+    "variants": [
+      "Magnetic Resonance Imaging Examination"
+    ],
+    "category": "train_vocabulary"
+  },
+  "epilepsy": {
+    "canonical": "Epilepsy",
+    "variants": [
+      "Epilepsy"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cerebral_palsy": {
+    "canonical": "Cerebral Palsy",
+    "variants": [
+      "Cerebral Palsy"
+    ],
+    "category": "train_vocabulary"
+  },
+  "developmental_delay": {
+    "canonical": "Developmental Delay",
+    "variants": [
+      "Developmental Delay"
+    ],
+    "category": "train_vocabulary"
+  },
+  "cad": {
+    "canonical": "Coronary Artery Disease",
+    "variants": [
+      "CAD",
+      "Coronary Artery Disease",
+      "coronary artery disease"
+    ],
+    "category": "abbreviation"
+  },
+  "copd": {
+    "canonical": "Pulmonary Disease",
+    "variants": [
+      "COPD",
+      "Pulmonary Disease",
+      "chronic obstructive pulmonary disease"
+    ],
+    "category": "abbreviation"
+  },
+  "t2dm": {
+    "canonical": "Diabetes Mellitus, Type 2",
+    "variants": [
+      "Diabetes Mellitus, Type 2",
+      "T2DM",
+      "type 2 diabetes",
+      "type 2 diabetes mellitus"
+    ],
+    "category": "abbreviation"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "range_patterns": [
+    "\\b(?:aged?|ages?|between)?\\s*(?P<low>\\d{1,3})\\s*(?:-|–|—|to|and)\\s*(?P<high>\\d{1,3})\\s*(?:years?|yrs?|y/o|yo)(?:\\s*of age)?\\b",
+    "\\bbetween\\s+(?P<low>\\d{1,3})\\s+and\\s+(?P<high>\\d{1,3})\\s*(?:years?|yrs?)(?:\\s*of age)?\\b"
+  ],
+  "minimum_patterns": [
+    "\\b(?:age(?:d)?\\s*)?(?:(?:≥|⩾|>=|\\\\?>|at least|older than|over|minimum(?: age)?(?: of)?|from)\\s*)(?P<age>\\d{1,3})\\s*(?:years?|yrs?|y/o|yo)?\\b",
+    "\\b(?P<age>\\d{1,3})\\s*(?:years?|yrs?|y/o|yo)\\s*(?:or older|and older|or above|and above)\\b",
+    "\\b(?:adults?|adult patients?)\\s*(?:aged)?\\s*(?P<age>\\d{1,3})\\s*(?:years?|yrs?)?\\s*(?:or older|and older|or above|and above)?\\b"
+  ],
+  "maximum_patterns": [
+    "\\b(?:age(?:d)?\\s*)?(?:(?:≤|⩽|<=|\\\\?<|under|younger than|less than|up to|maximum(?: age)?(?: of)?)\\s*)(?P<age>\\d{1,3})\\s*(?:years?|yrs?|y/o|yo)?\\b",
+    "\\b(?P<age>\\d{1,3})\\s*(?:years?|yrs?|y/o|yo)\\s*(?:or younger|and younger|or below|and below)\\b"
+  ],
+  "fallback_minimum_patterns": [
+    "\\b(?:aged?|ages?)\\s+(?P<age>\\d{1,3})\\s*(?:years?|yrs?)\\b"
+  ],
+  "age_context_terms": [
+    "age",
+    "aged",
+    "ages",
+    "years old",
+    "years of age",
+    "adult",
+    "adults",
+    "minor",
+    "minors",
+    "pediatric",
+    "paediatric",
+    "child",
+    "children",
+    "adolescent",
+    "newborn",
+    "infant",
+    "inclusion",
+    "exclusion",
+    "eligible",
+    "eligibility",
+    "patient",
+    "patients",
+    "participant",
+    "participants"
+  ],
+  "noisy_number_terms": [
+    "follow-up",
+    "follow up",
+    "week",
+    "month",
+    "day",
+    "hour",
+    "minute",
+    "second",
+    "visit",
+    "cycle",
+    "dose",
+    "mg",
+    "ml",
+    "mmhg",
+    "bmi",
+    "body mass index",
+    "confidence interval",
+    "p <",
+    "p >",
+    "p =",
+    "n=",
+    "n =",
+    "table",
+    "figure"
+  ],
+  "exclusion_context_terms": [
+    "exclusion",
+    "excluded",
+    "not eligible",
+    "ineligible"
+  ]
+}
