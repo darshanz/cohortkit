@@ -6,6 +6,8 @@ biomedical full-text articles in NXML format.
 The extractor is built for offline use. It combines article parsing, local rule
 modules, optional registry lookup, and optional local model fallbacks.
 
+![CohortKit architecture](img/architecture_cohortkit.png)
+
 For each article, `CohortCriteriaExtractor` returns a dictionary with:
 
 ```text
